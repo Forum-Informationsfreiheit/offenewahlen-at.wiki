@@ -47,8 +47,6 @@ Weitere Wahlen
 * Landwirtschaftskammer Wahlen
 * Volksabstimmungen
 
-## Warum Offene Wahlen?
-
 ## Beispiel Georgien
 in georgien gibt es eine unabhängige wahlbehörde, die heisst central election commission. die ist alleine für die wahldurchführung verantwortlich. georgien ist kein förderales system. dort werden die wahlsprengel ausgezählt, und die resultate werden dann an die district commission und dann an die central election commission gemeldet, und die stellt das direkt online wenn es da ist. das ist in der regel irgendwann zwischen 20:00 und 3:00 früh, weil die wahllokale länger offenhaben als viele kleine bei uns, und weil das auszählen nicht immer ganz effizient ist.
 

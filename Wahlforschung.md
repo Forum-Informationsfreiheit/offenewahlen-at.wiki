@@ -1,4 +1,4 @@
-research[http://derstandard.at/2000035850803/Wie-Waehlerstromanalysen-funktionieren?_blogGroup=4](http://derstandard.at/2000035850803/Wie-Waehlerstromanalysen-funktionieren?_blogGroup=4)
+[http://derstandard.at/2000035850803/Wie-Waehlerstromanalysen-funktionieren?_blogGroup=4](http://derstandard.at/2000035850803/Wie-Waehlerstromanalysen-funktionieren?_blogGroup=4)
 
 [http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/](http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/)
 

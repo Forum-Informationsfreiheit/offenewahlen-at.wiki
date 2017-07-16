@@ -2,6 +2,32 @@
 * [Wahlen in Ö sterreich @ Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)
 * [Help.gv.at](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320000.html)
 
+## Wahlen in AT
+Nächsten Wahlen ([Wikipedia](https://de.wikipedia.org/wiki/Wahltermine_in_%C3%96sterreich))
+1. 2017: Landtagswahlen Kärnten
+2. 2017, Herbst: Gemeinderatswahlen Burgenland
+3. 2018: Nationalratswahlen 
+4. 2018: Landtagswahl Niederösterreich 2018
+5. 2018: Landtagswahl Salzburg 2018
+6. 2018: Landtagswahl Tirol 
+7. 2018: Gemeinderatswahlen Innsbruck
+8. 2019: Landtagswahl Vorarlberg
+9. 2019, Mai: Europawahl
+10. Landtagswahl Wien 2020
+11. Landtagswahl Oberösterreich 2020
+12. Landtagswahl Steiermark 2020
+13. Landtagswahl Burgendland 2020
+14. Gemeinderatswahlen Niederösterreich 2020
+15. Gemeinderatswahlen Oberösterreich 2020
+16. Gemeinderatswahlen Kärnten 2021
+
+Weitere Wahlen
+* ÖH Wahlen
+* Wirtschaftskammer Wahlen
+* Arbeiterkammer Wahlen
+* Landwirtschaftskammer Wahlen
+* Volksabstimmungen
+
 ## Warum Offene Wahlen?
 
 1. Argumente für Open Election Data überlegen

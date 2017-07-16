@@ -1,4 +1,4 @@
-Hier findest du alle Ressourcen zum Projekt Offene Wahlen Österreich zu finden. Diese wurden auf zwei verschiedene Arten aufgeteilt: Wiki-Seiten hier drinnen und eigene GitHub Repositories für die einzelnene Projekte. 
+Hier findest du alle Ressourcen zum Projekt Offene Wahlen Österreich ([offenewahlen.at](http://offenewahlen.at/ressourcen)) zu finden. Diese wurden auf zwei verschiedene Arten aufgeteilt: Wiki-Seiten hier drinnen und eigene GitHub Repositories für die einzelnene Projekte. 
 
 Die Wiki-Seiten:
 - [Forderungen](https://github.com/OKFNat/offenewahlen-at/wiki/Forderungen)

@@ -1,8 +1,26 @@
+Hier findest du alle Ressourcen zum Projekt Offene Wahlen Österreich zu finden. Diese wurden auf zwei verschiedene Arten aufgeteilt: Wiki-Seiten hier drinnen und eigene GitHub Repositories für die einzelnene Projekte. 
 
-* [Wahlen in Ö sterreich @ Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)
-* [Help.gv.at](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320000.html)
+Die Wiki-Seiten:
+- [Forderungen](https://github.com/OKFNat/offenewahlen-at/wiki/Forderungen)
+- [Wahlen generell](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlen-generell)
+- [Projekte](https://github.com/OKFNat/offenewahlen-at/wiki/Projekte)
+- [Daten](https://github.com/OKFNat/offenewahlen-at/wiki/Daten)
+- [Visualisierungen](https://github.com/OKFNat/offenewahlen-at/wiki/Visualisierungen)
+- [Sonstiges](https://github.com/OKFNat/offenewahlen-at/wiki/Sonstiges)
+- [Wahlrecht AT](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlrecht-AT)
+- [Wahlforschung](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlforschung)
+
+Die anderen Repositorien:
+* [OKFNat/offenewahlen-api-specification](https://github.com/OKFNat/offenewahlen-api-specification)
+* [OKFNat/offenewahlen-api](https://github.com/OKFNat/offenewahlen-api)
+* [OKFNat/offenewahlen-wikidata](https://github.com/OKFNat/offenewahlen-wikidata)
+* [OKFNat/offenewahlen-nrw17](https://github.com/OKFNat/offenewahlen-nrw17)
+* [OKFNat/offenewahlen-website](https://github.com/OKFNat/offenewahlen-website)
 
 ## Wahlen in AT
+* [Wahlen in Österreich @ Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)
+* [Help.gv.at](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320000.html)
+
 Nächsten Wahlen ([Wikipedia](https://de.wikipedia.org/wiki/Wahltermine_in_%C3%96sterreich))
 1. 2017: Landtagswahlen Kärnten
 2. 2017, Herbst: Gemeinderatswahlen Burgenland

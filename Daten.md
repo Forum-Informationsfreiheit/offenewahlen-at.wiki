@@ -9,9 +9,7 @@
 * Freie Lizenzierung: nutzen, aufbauen und teilen für jeden Zweck. Open Definition. Public Domain zu bevorzugen (in AT explizite Public Domain Dedication machen!). Best Practice: Argentinien
 * Permanent zugänglich: unendlich lange. Stabiler Service. zB Archiv oder Repository. Permantente URL verwenden. 
 
-## Schlüssel-Informtionen
-# Schlüssel-Kategorien
-
+## Schlüssel-Kategorien
 Sind wichtig um die Integrität der Wahlen sicher zu stellen. Die Kategorien starten bei den Vorwahlen, gehen durch den Wahltag und bewegen sich in die Nachwahl-Periode. Dabei soll eine Definition der Abschnitte und eine Erklärung wie sich diese zu den Integritäts-Prinzipien beziehen.
 
 * Rechtliches Rahmenwerk: Wahlrecht und andere legislative Texte die sich auf Wahlen beziehen inklusive Texte von der Wahlbehörde.
@@ -32,3 +30,102 @@ Sind wichtig um die Integrität der Wahlen sicher zu stellen. Die Kategorien sta
 * Wahlergebnisse
 * Elektronisches Wählen und Zählen: nicht relevant
 * Wahlbeschwerden, Wahlanfechtung und Aulfösung
+
+## Open Data
+
+### Status Quo
+
+Von insgesamt 110 Ergebnissen beim [Suchbegriff "wahl"](https://www.data.gv.at/suche/?search-term=wahl&connection=and&search-data-only=search-data-only#showresults) (5. Juli 2016), sind lediglich folgende 6 Datensets zu Wahlen vollständig.
+
+* Buneswahlen (BMI)
+    * EU Wahl [2014](https://www.data.gv.at/katalog/dataset/2b10a91b-51d5-4e34-b992-8fd3a3121f0d) → nicht auf Sprengelebene, nicht UTF8
+    * [NRW13](https://www.data.gv.at/katalog/dataset/09716341-2bea-4298-9525-e936d8247d19)
+* Land Niederösterreich
+    * LTW 
+        * [2008](https://www.data.gv.at/katalog/dataset/ad0033dd-231e-440f-936f-1d6eecc50018): Latin1, schlechter Header, nicht auf Sprengelebene
+        * [2003](https://www.data.gv.at/katalog/dataset/c4ca1ffc-e8f1-4ce9-8acc-35a2f667b75b): Latin1, schlechter Header, nicht auf Sprengelebene
+        * [2013](https://www.data.gv.at/katalog/dataset/cc80fb78-6ede-4032-bed3-663c11629894): Latin1, schlechter Header, nicht auf Sprengelebene
+        * [1998](https://www.data.gv.at/katalog/dataset/land-noe-landtagswahlen/resource/4dcb7976-f982-4bb5-8d01-955cd80711bd): Latin1, schlechter Header, nicht auf Sprengelebene
+    * [GRW](https://www.data.gv.at/katalog/dataset/c92921b8-c831-4f5e-8866-ab6d73047bfe)
+        * 1995: nicht auf Sprengelebene
+        * 2000: nicht auf Sprengelebene
+        * 2005: nicht auf Sprengelebene
+        * 2010: nicht auf Sprengelebene
+
+### Urheber_innenrecht
+
+**1) Sind die Wahlergebnisse urheberrechtlich schützbar? (Ergebnisse bis dato auf data.gv.at unter CC BY, nicht Gemeinfrei)**
+
+Outcome Diskussion mit Clemens Wass:
+
+[https://openlaws.com/detail/6a174d1f-bfb1-41d5-afef-3fe4269392f5/de/MULTI](https://openlaws.com/detail/6a174d1f-bfb1-41d5-afef-3fe4269392f5/de/MULTI)
+
+[https://openlaws.com/detail/a009cb6b-f25c-48b9-a2b8-147167a62816/de/MULTI](https://openlaws.com/detail/a009cb6b-f25c-48b9-a2b8-147167a62816/de/MULTI)
+
+Ev auch Sammlung relevant [https://openlaws.com/detail/4c7ba4a3-243e-40b3-94ee-cc425769bc65/de/MULTI](https://openlaws.com/detail/4c7ba4a3-243e-40b3-94ee-cc425769bc65/de/MULTI)
+
+Die Zahlen an sich können urheberrechtlich nicht geschützt werden, da Fakten und keine kreative Leistung. Die Struktur kann unter dem Leistungsschutzrecht geschützt werden, sprich der Aufwand der erbrachten Leistung um die Struktur zu erstellen.
+
+Urheber für kreative Werke, Leistungsschutz nicht kreativ, aber es steckt Leistung dahinter (Argument: ist zwar nicht kreativ aber trotzdem schützenswert, weil viel Arbeit reingeflossen ist).
+
+**2. Ist die Struktur eines Ergebnis-Spreadsheets unter dem Leistungsschutzrecht schützbar?**
+
+Es könnte sich auf die Datenbank hinter dem CSV Export bezogen werden.
+
+**TODO**
+* Leistungsschutz §76c ansehen
+* Man könnte mit §7 argumentieren → ansehen
+
+Zu § 7: Ist eventuell eine Bekanntmachung laut § 7.
+
+Zu §76c: Zumindest für Beschaffung und Überprüfung wird da schon Investiert.
+
+**2) Steht das Wahlrecht unter urheberrechtlichen Schutz?**
+
+## Vorhandene Daten (nicht Open)
+* [data.gv.at: Suche "Wahlen"](https://www.data.gv.at/suche/?search-term=wahlen&searchIn=catalog)
+* [Autnes](http://data.autnes.at/datadownload.htm)
+* [BMI](http://www.bmi.gv.at/cms/BMI_Service/parteienverz/start.aspx)
+* [Rechnungshof](http://www.rechnungshof.gv.at/sonderaufgaben/parteiengesetz.html)
+* [European Election Database](http://www.nsd.uib.no/european_election_database/country/austria/)
+
+### Daten die rund um Wahlen anfallen
+* Ergebnisse in Echtzeit
+* Wahlstationen
+* Wahler_innenregister
+* Kandidat_innen / Parteien
+* Metadata über Wahl
+* Wahlumfragen
+* Kampagnenfinanzierung
+* Medienberichterstattung
+* Social Media
+* Wahlmodelle
+* Wählerstrom-Analyse
+
+### Datenpacket
+Es wäre interessant, ein Datenpacket zu einer Wahl anzubieten, welche als ZIP-Datei alle benötigten Daten beinhaltet. Sozusagen ein Bulk-Download der API.
+* Readme
+* Ergebnisse
+- Gemeindegrenzen
+* Wahlregister
+* Kandidat_innen und/oder Parteien
+* Kampagnenfinanzen
+
+
+## Dateiformate
+* [https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ciq](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ciq) 
+
+CSV
+* Enthält keine Metadaten. Sehr weit verbreitet in der Nutzung.
+
+XML
+* Enthält Metadaten. Schlecht für Menschen.
+* Election Markup Language
+    * [https://en.wikipedia.org/wiki/Election_Markup_Language](https://en.wikipedia.org/wiki/Election_Markup_Language) 
+    * [http://docs.oasis-open.org/election/eml/v5.0/EML-Process-Data-Requirements-v5.0.html](http://docs.oasis-open.org/election/eml/v5.0/EML-Process-Data-Requirements-v5.0.html) 
+    * [https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=election](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=election) 
+    * [http://docs.oasis-open.org/election/eml/v5.0/os/EML-Schemas-v5.0/](http://docs.oasis-open.org/election/eml/v5.0/os/EML-Schemas-v5.0/) 
+    * [http://docs.oasis-open.org/election/eml/v5.0/os/EML-Data-Dictionary-v5.0.html](http://docs.oasis-open.org/election/eml/v5.0/os/EML-Data-Dictionary-v5.0.html) 
+
+JSON
+* Enthält keine Metadaten. Gut für Hierarchien und komplexere Strukturen sowie für Web-Applikationen.

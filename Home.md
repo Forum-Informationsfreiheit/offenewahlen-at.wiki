@@ -47,14 +47,3 @@ Weitere Wahlen
 * Landwirtschaftskammer Wahlen
 * Volksabstimmungen
 
-## Beispiel Georgien
-in georgien gibt es eine unabhängige wahlbehörde, die heisst central election commission. die ist alleine für die wahldurchführung verantwortlich. georgien ist kein förderales system. dort werden die wahlsprengel ausgezählt, und die resultate werden dann an die district commission und dann an die central election commission gemeldet, und die stellt das direkt online wenn es da ist. das ist in der regel irgendwann zwischen 20:00 und 3:00 früh, weil die wahllokale länger offenhaben als viele kleine bei uns, und weil das auszählen nicht immer ganz effizient ist.
-
-leider ändern die führ jede wahl die webseite und wie sie das praktisch veröffenltichen. ich schau mal, was ich aktuell dazu finde
-
-aber: ja, resultate für jedes wahllokal werden online gestellt, und wenn alle da sind wird das ergebnis verkündet, das dann noch beeinsprucht werden kann. das amtliche endergebnis dauert bei uns ja auch eine woche oder 10 tage
-
-[Website](http://cesko.ge/eng/)
-
-The Central Election Commission in Georgia posted images of the polling station forms in near real-time for the 2012 Parliamentary Election, the 2013 Presidential Election, and the 2014 Municipal Elections. Colombia's National Registrar published image scans of polling station forms for the 2014 Senate Election. In 2012, Mexico's Federal Electoral Institute (IFE) posted the images and preliminary results at the polling station level (called "Actas") for the Presidential, Senate and Deputy Elections on their[PREP system](https://prep2012.ife.org.mx/prep/introduccion.html) website.
-

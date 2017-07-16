@@ -1,5 +1,10 @@
 Projekte rund um Wahlen
 
+## Information
+* [National Democratic Institute: Elections](https://www.ndi.org/what-we-do/elections)
+* [Transparency International AT: Projekt Parteienfinanzierung](https://www.ti-austria.at/was-wir-tun/antikorruptions-projekte/projekt-parteienfinanzierung/)
+* [Voting Information Project](https://www.votinginfoproject.org/)
+
 ## Analysen
 * [Fact Checks of the 2016 US Election at New York Times](https://www.nytimes.com/interactive/2016/us/elections/fact-check.html)
 

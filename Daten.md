@@ -1,3 +1,15 @@
+## Daten
+* Landtags- und auch Gemeindratswahlen pro Bundesland: 
+    * Burgenland: [https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp](https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp)
+    * Kärnten: [http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen](http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen)
+    * Niederösterreich: [http://www.noe.gv.at/Politik-Verwaltung/Wahlen.html](http://www.noe.gv.at/Politik-Verwaltung/Wahlen.html)
+    * Oberösterreich: [http://www.land-oberoesterreich.gv.at/12754.htm](http://www.land-oberoesterreich.gv.at/12754.htm) 
+    * Salzburg: [https://www.salzburg.gv.at/pol/ls-wahl/](https://www.salzburg.gv.at/pol/ls-wahl/)
+    * Steiermark: [http://www.verwaltung.steiermark.at/cms/beitrag/11679987/74837604/](http://www.verwaltung.steiermark.at/cms/beitrag/11679987/74837604/) 
+    * Tirol: [https://wahlen.tirol.gv.at/](https://wahlen.tirol.gv.at/)
+    * Vorarlberg: [http://www.vorarlberg.at/wahlen](http://www.vorarlberg.at/wahlen)
+    * Wien: [https://www.wien.gv.at/politik/wahlen/index.html](https://www.wien.gv.at/politik/wahlen/index.html)
+
 ## Prinzipien
 * zeitlich: so schnell wie möglich wie sie nützlich vorhanden sind. Da die Prozessabschnitte der Wahlen interdependent sind und aufeinander aufbauen, ist dies ein sehr wichtiger Punkt. Dabei müssen Daten regelmäßig aktualisiert werden, weshalb Nutzer_innen schnell die Änderungen auffinden und identifizieren sollen können. Daten gleich zu veröffentlichen zeigt, dass der Prozess vertrauenswürdig ist. Beispiel Ergebnisse Wahllokal: Wenn es zu veränderungen kommt, müssen a) die Daten explizit die Änderung beinhalten, b) warum die Änderungen gemacht wurden und c) wann diese gemacht wurden. 
 * granular: kleinste möglichke Granularität und Detail. Nicht aggregiert oder verändert. Rohdaten! Wichtig für Transparenz und Rechenschaft. Wichtig um Betrug und Fehler zu finden. Leaders of the G8 governments explicitly acknowledged the importance of this principle when they signed the[ G8 Open Data Charter (and Technical Annex)](https://www.gov.uk/government/publications/open-data-charter/g8-open-data-charter-and-technical-annex#principle-2-quality-and-quantity) in June of 2013. In the Open Data Charter, the governments of Canada, France, Germany, Italy, Japan, Russia, the United States and the United Kingdom commit to releasing high-quality open data and state that the data will be "in their original, unmodified form and **at the finest level of granularity available**."

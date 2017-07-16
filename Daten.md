@@ -124,6 +124,14 @@ Es wäre interessant, ein Datenpacket zu einer Wahl anzubieten, welche als ZIP-D
 * Kandidat_innen und/oder Parteien
 * Kampagnenfinanzen
 
+## Software
+
+* [Google App](https://googlegeodevelopers.blogspot.co.at/2016/09/a-sizzling-open-source-release-for.html) → [Repo](https://github.com/google/election-au-2016)
+
+## Python
+
+- [Open Election Data Pipeline](http://docs.openelections.net/guide/)
+- [https://github.com/fin/bpw16](https://github.com/fin/bpw16)
 
 ## Dateiformate
 * [https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ciq](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ciq) 

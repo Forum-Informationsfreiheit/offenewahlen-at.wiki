@@ -15,4 +15,7 @@ Graphic by ACE Project (CC by-sa 4.0)
 
 ## Wahlen in AT
 * [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/)
+* Verhältniswahlrecht
+* Österreichische Staatsbürger_innen wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben
+* Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.
 

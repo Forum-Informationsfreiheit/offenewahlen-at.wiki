@@ -1,3 +1,5 @@
+
+## Allgemein
 Eine glaubwürdige Wahl ist charakterisiert durch:
 * Inklusion:  equal opportunities for all eligible citizens
 * Transparenz: each step is open to scrutiny, and stakeholders can independently verify whether the process is conducted honestly and accurately.
@@ -11,4 +13,6 @@ The will of the people, expressed through their ballots, provides the basis of a
 ![Electoral Cycle](https://upload.wikimedia.org/wikipedia/commons/7/76/Electoral-cycle.png)
 Graphic by ACE Project (CC by-sa 4.0)
 
+## Wahlen in AT
+* [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/)
 

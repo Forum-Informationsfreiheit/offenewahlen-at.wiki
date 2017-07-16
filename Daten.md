@@ -1,4 +1,4 @@
-## Daten
+## Datenquellen
 * Landtags- und auch Gemeindratswahlen pro Bundesland: 
     * Burgenland: [https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp](https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp)
     * Kärnten: [http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen](http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen)

@@ -2,9 +2,7 @@
 * Österreichische Staatsbürger_innen wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben
 * Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.
 
-
 ## Wahlgrundsätze
-
 ### Allgemeines Wahlrecht
 
 Alle **österreichischen Staatsbürgerinnen/österreichischen Staatsbürger**, die das Wahlalter erreicht haben, haben grundsätzlich das **Recht zu wählen (aktives Wahlrecht) und gewählt zu werden (passives Wahlrecht)**. Gewählt werden können der[ Bundespräsident](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320611.html#Bundespraesident) sowie die Abgeordneten in die "Allgemeinen Vertretungskörper" (auf Bundesebene der[ Nationalrat](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320610.html#Nationalrat), auf Landesebene die[ Landtage](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320620.html#Landtag), auf Gemeindeebene der[ Gemeinderat](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320621.html#GemeindeBuergermeister) sowie die von Österreich zu entsendenden[ Mitglieder zum Europäischen Parlament](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320630.html)). In einigen Bundesländern können Staatsbürgerinnen/Staatsbürger auch die Bürgermeisterin/den Bürgermeister wählen.
@@ -18,13 +16,9 @@ Die Bürgerinnen/die Bürger dürfen von niemandem in ihrer Wahl beeinflusst wer
 Die **Stimmabgabe** soll in einer Art und Weise erfolgen, **die für die Wahlbehörde und die Öffentlichkeit nicht erkennbar** ist. U.a. sollen folgende Maßnahmen die Geheimhaltung der Wahlentscheidung sicherstellen:
 
 * Wahlzelle
-
 * Wahlkuvert
-
 * Wahlurne
-
 * Gesetzlicher Schutz des Wahlgeheimnisses
-
 * Eidesstattliche Erklärung bei der Briefwahl
 
 Durch das Wahlgeheimnis wird die Wahlfreiheit geschützt.
@@ -82,9 +76,7 @@ Um in Österreich bei einer Wahl, insbesondere bei der Nationalratswahl, zu kand
 ### Ausschluss vom Wahlrecht
 
 Ein Ausschluss vom Wahlrecht beruht stets auf einer individuellen richterlichen Entscheidung. Das zuständige **Strafgericht kann** unter Zugrundelegung der Umstände des Einzelfalls Personen **vom Wahlrecht ausschließen**, die
-
 * wegen einer **vorsätzlich begangenen Straftat** zu einer **(nicht bedingt nachgesehenen) mehr als fünfjährigen Freiheitsstrafe rechtskräftig verurteilt** worden sind
-
 * wegen **bestimmter Delikte**, wie z.B. Landesverrat, Wahlbetrug, NS-Wiederbetätigung, Terror etc. zu einer **(nicht bedingt nachgesehenen) mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt** worden sind
 
 [Parlament](https://www.parlament.gv.at/PERK/PARL/DEM/GRUNDS/)
@@ -104,7 +96,6 @@ Aufgrund des Ergebnisses der Nationalratswahl vom 29. September 2013 setzt sich 
 Vorsitz: Innenminister (aktuell Sobotka)
 
 Stellvertreter: Mathias Vogl, Robert Stein, Gregor Wenda
-
 
 **Wahlbehörde / Wahllokal**
 

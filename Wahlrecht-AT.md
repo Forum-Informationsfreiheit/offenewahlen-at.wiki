@@ -251,4 +251,7 @@ Die Zeitungen bekommen hier direkten Zugang bei der Landeswahlbehörden auf die 
 
 [help](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320410.html)
 
+## Geschichte
+
+* [Wahlrechtsentwicklung in Österreich 1848 bis heute](http://www.demokratiezentrum.org/wissen/timelines/wahlrechtsentwicklung-in-oesterreich-1848-bis-heute.html)
 

@@ -14,6 +14,32 @@ The will of the people, expressed through their ballots, provides the basis of a
 Graphic by ACE Project (CC by-sa 4.0)
 
 ## Wahlen in AT
-Nähere Infos zum Wahlrecht auf der [Wiki-Page](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlrecht).
 
 Das [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/) ist die Bundeswahlbehörde und richtet somit die bundesweiten Wahlen aus. Es besteht in Österreich ein **Verhältniswahlrecht**. Österreichische Staatsbürger_innen sind, wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben, wahlberechtigt. Passives Wahlrecht, also die Möglichkeit sich als KandidatIn aufzustellen und gewählt zu werden, ist ab dem 18. Lebensjahr, für die Bundespräsidentenwahl ab 35.
+
+Die nächsten Wahlen ([Wikipedia](https://de.wikipedia.org/wiki/Wahltermine_in_%C3%96sterreich))
+1. 2017: Landtagswahlen Kärnten
+2. 2017, Herbst: Gemeinderatswahlen Burgenland
+3. 2018: Nationalratswahlen 
+4. 2018: Landtagswahl Niederösterreich 2018
+5. 2018: Landtagswahl Salzburg 2018
+6. 2018: Landtagswahl Tirol 
+7. 2018: Gemeinderatswahlen Innsbruck
+8. 2019: Landtagswahl Vorarlberg
+9. 2019, Mai: Europawahl
+10. Landtagswahl Wien 2020
+11. Landtagswahl Oberösterreich 2020
+12. Landtagswahl Steiermark 2020
+13. Landtagswahl Burgendland 2020
+14. Gemeinderatswahlen Niederösterreich 2020
+15. Gemeinderatswahlen Oberösterreich 2020
+16. Gemeinderatswahlen Kärnten 2021
+
+Weitere Wahlen
+* ÖH Wahlen
+* Wirtschaftskammer Wahlen
+* Arbeiterkammer Wahlen
+* Landwirtschaftskammer Wahlen
+* Volksabstimmungen
+
+Nähere Infos zum Wahlrecht auf der [Wiki-Page](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlrecht).

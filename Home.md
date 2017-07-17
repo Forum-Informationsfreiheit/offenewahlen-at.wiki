@@ -32,3 +32,8 @@ Die anderen Repositorien:
 * Wieviel kosten Wahlkampagnen?
 * Wer ist eigentlich zur Wahl zugelassen?
 * Welche Forderungen werden laut und wie stehen diese im Verhältnis zu Zahlen und Fakten?
+
+## Ressourcen
+* [BMI - Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)
+* [Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)
+* [Help.gv.at](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320000.html)

@@ -17,6 +17,8 @@ Graphic by ACE Project (CC by-sa 4.0)
 
 Das [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/) ist die Bundeswahlbehörde und richtet somit die bundesweiten Wahlen aus. Es besteht in Österreich ein **Verhältniswahlrecht**. Österreichische Staatsbürger_innen sind, wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben, wahlberechtigt. Passives Wahlrecht, also die Möglichkeit sich als KandidatIn aufzustellen und gewählt zu werden, ist ab dem 18. Lebensjahr, für die Bundespräsidentenwahl ab 35.
 
+Es gibt etwa 13.000 Wahllokale.
+
 Die nächsten Wahlen ([Wikipedia](https://de.wikipedia.org/wiki/Wahltermine_in_%C3%96sterreich))
 1. 2017: Landtagswahlen Kärnten
 2. 2017, Herbst: Gemeinderatswahlen Burgenland

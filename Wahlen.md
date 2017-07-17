@@ -1,5 +1,6 @@
 
 ## Allgemein
+
 Eine glaubwürdige Wahl ist charakterisiert durch:
 * Inklusion:  equal opportunities for all eligible citizens
 * Transparenz: each step is open to scrutiny, and stakeholders can independently verify whether the process is conducted honestly and accurately.
@@ -13,7 +14,7 @@ The will of the people, expressed through their ballots, provides the basis of a
 ![Electoral Cycle](https://upload.wikimedia.org/wikipedia/commons/7/76/Electoral-cycle.png)
 Graphic by ACE Project (CC by-sa 4.0)
 
-## Wahlen in AT
+## Wahlen in Österreich
 
 Das [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/) ist die Bundeswahlbehörde und richtet somit die bundesweiten Wahlen aus. Es besteht in Österreich ein **Verhältniswahlrecht**. Österreichische Staatsbürger_innen sind, wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben, wahlberechtigt. Passives Wahlrecht, also die Möglichkeit sich als KandidatIn aufzustellen und gewählt zu werden, ist ab dem 18. Lebensjahr, für die Bundespräsidentenwahl ab 35.
 

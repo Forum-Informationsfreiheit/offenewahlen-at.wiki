@@ -11,6 +11,7 @@ Die zentrale Frage die zu beantworten ist: **Warum sollen Wahldaten offen gemach
 * **Reduce tension** when, for example, election monitoring organizations combine results data with their assessment of the election day process and make early projections of the results;
 * **Generate new insights** when, for example, citizen organizations combine results data with information on the location of political violence.
 * **Increase the transparency** of individual election processes when, for example, citizen election monitoring organizations combine it with their monitoring efforts;
+* Nicht diskriminierend: keine Barrieren in der Nutzung. Keine Anfordungen an Nutzungszweck, keine Registrierung oder Ähnliches. Anonymer Zugang zu Daten!
 * **Improve the effectiveness of an election management body** when, for example, it allows voters to check those registered at their address or when the images of results forms are released and citizens can check the transcription of results;
 * **Increase voter participation** in elections when, for example, citizen organizations use registration rates to help historically marginalized populations register to vote or when political parties use the information in voter outreach;
 * **Increase citizen engagement** when, for example, the results of individual polling stations are released and voters can check the results of their station and compare it to nearby stations;
@@ -32,6 +33,8 @@ Die zentrale Frage die zu beantworten ist: **Warum sollen Wahldaten offen gemach
 
 Most of the data collected by governments should by law be public data -- and "public data" should be open to, and shared with, the public. Indeed, just as elections and government belong to the people, public data belongs to the people
 
+nutzen, aufbauen und teilen für jeden Zweck. Open Definition. Public Domain zu bevorzugen (in AT explizite Public Domain Dedication machen!). Best Practice: Argentinien
+
 
 **Q2. Warum für alle zugänglich?**
 
@@ -44,6 +47,8 @@ Most of the data collected by governments should by law be public data -- and "p
 
 Daten können als nicht amtlich markiert werden
 
+so schnell wie möglich wie sie nützlich vorhanden sind. Da die Prozessabschnitte der Wahlen interdependent sind und aufeinander aufbauen, ist dies ein sehr wichtiger Punkt. Dabei müssen Daten regelmäßig aktualisiert werden, weshalb Nutzer_innen schnell die Änderungen auffinden und identifizieren sollen können. Daten gleich zu veröffentlichen zeigt, dass der Prozess vertrauenswürdig ist. Beispiel Ergebnisse Wahllokal: Wenn es zu veränderungen kommt, müssen a) die Daten explizit die Änderung beinhalten, b) warum die Änderungen gemacht wurden und c) wann diese gemacht wurden.
+
 
 **Q4. Warum einen offenen Datenstandard?**
 
@@ -53,6 +58,8 @@ Daten können als nicht amtlich markiert werden
 **Q5. Warum granular auf Sprengelebene?**
 
 **A:** Die Daten sollen in möglichst kleiner räumlicher und zeitlicher Granularität (Auflösung) und Detail angeboten werden. Also nicht aggregiert oder verändert, sondern die Rohdaten (z. B. Wahlergebnisse auf Sprengelebene). Dies ist wichtig für Transparenz und Rechenschaft und um Betrug und Fehler zu finden. Die [G8 Open Data Charter (and Technical Annex)](https://www.gov.uk/government/publications/open-data-charter/g8-open-data-charter-and-technical-annex#principle-2-quality-and-quantity) führt dazu an, Daten sollen “in their original, unmodified form and at the finest level of granularity available.” zugänglich gemacht werden.
+
+kleinste möglichke Granularität und Detail. Nicht aggregiert oder verändert. Rohdaten! Wichtig für Transparenz und Rechenschaft. Wichtig um Betrug und Fehler zu finden.
 
 
 **Q6. Warum in JSON?**
@@ -74,15 +81,23 @@ Daten können als nicht amtlich markiert werden
 
 **A:** Die Daten sollen maschinenlesbar in einem offenen Dateiformat vorhanden sein. Dies soll es Computern einfach ermöglichen die Daten auszulesen und zu verwenden sowie die langfristige Nutzung der Daten sicherstellen. Hier haben sich CSV und JSON als Standard etabliert. Das soll aber nicht die Darstellung für Menschen abschaffen. Die Ergebnisse sollen auch weiterhin auf der Website vom BMI dargestellt werden.
 
+Beispiel für Unterschied zwischen human und machine readable: Cover eines Magazins und Barcode dazu. Keine PDF’s (nur ergänzend)
+
+Proprietär ist nicht auf Langfristigkeit ausgelegt. → CSV, JSON, XML
+
 
 **Q10: Warum via API?**
 
 **A:** Die Daten sollen online über eine offene Schnittstelle (API) verfügbar gemacht und als JSON zur Verfügung gestellt werden. Die Verbindung sollte über https gesichert sein, um die Integrität der Daten und die Authentizität des Absenders bei der Übertragung sicherstellen zu können.
 
+Frei im Internet zugänglich: keine monetären Kosten. Leicht auffindbar. SEO, Sitemap. 
+
 
 **Q11: Warum permanent zugänglich?**
 
 **A:** Die Daten sollen permanent zugänglich gemacht werden. Dazu benötigt es einen stabilen Web-Service und einen permanenten Identifier (URL).
+
+unendlich lange. Stabiler Service. zB Archiv oder Repository. Permantente URL verwenden.
 
 
 **Q12: Warum rückwirkend auf vergangene Ergebnisse?**
@@ -103,9 +118,11 @@ Die Seite wird versioniert. Aktuell liegt sie unter der Version 1 vor, bei genü
 Daten zu Finanzierung, wie Ein- und Ausgaben der Parteien oder öffentliche und private Zuwendungen unterliegen nicht der Verantwortung des BMI, sondern sind Teil des Parteiengesetz. Daher wird dies nicht in den Forderungen aufgelistet, ist aber ein sehr wichtiger Teil für integere Wahlen.
 
 
-**Q14: Warum als Bulk-Download?**
+**Q14: Warum komplett und als Ganzes?**
 
-**A:** Es sollen keine Daten fehlen und ein kompletter Download in einer Datei (bulk) der Daten angeboten werden. Dies ist besonders wichtig, wenn es einen geographischen Faktor zu den Wahlen gibt. Komplett bedeutet auch, dass es eine umfassende Dokumentation zu den Daten gibt. Mindestinhalt sind Struktur der Daten, Felder, Abkürzungen, Variablen, wie die Daten gesammelt wurden, Zweck der Sammlung, Zielgruppe, Links zu weiterführenden Daten und Kontakt für Fragen.
+**A:** Ist besonders wichtig, wenn es einen geographischen Faktor zu den Wahlen gibt. Die Daten sollen in einer Datei zugänglich sein. Komplett bedeutet auch, dass es eine umfassende Dokumentation zu den Daten gibt. Mind. Inhalt: Struktur der Daten, Felder, Abkürzungen, Variablen, wie die Daten gesammelt, zweck der Sammlung, Zielgruppe, Links zu weiterführenden Daten, Kontakt bei Fragen und Labels. → G8 Open Data Charter: "Vollständig beschrieben um Nutzer_innen die Daten vollständig zu verstehen."
+
+Es sollen keine Daten fehlen und ein kompletter Download in einer Datei (bulk) der Daten angeboten werden. Dies ist besonders wichtig, wenn es einen geographischen Faktor zu den Wahlen gibt. Komplett bedeutet auch, dass es eine umfassende Dokumentation zu den Daten gibt. Mindestinhalt sind Struktur der Daten, Felder, Abkürzungen, Variablen, wie die Daten gesammelt wurden, Zweck der Sammlung, Zielgruppe, Links zu weiterführenden Daten und Kontakt für Fragen.
 
 ## Stories
 

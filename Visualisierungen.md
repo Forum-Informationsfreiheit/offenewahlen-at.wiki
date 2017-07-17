@@ -1,12 +1,15 @@
 
 ## Beispiele
+
 ### Projekte
+
 * [Dawingdata](http://www.drawingdata.net/)
 * [wahl.furt.at](http://wahl.furt.at/)
 * [austromorph](https://austromorph.space/)
 * [Wahlanaysle](http://www.wahlanalyse.com/)
 
 ### Kampagnen
+
 * [Was Hofers und van der Bellens Anhänger auf Facebook sehen at der Standard](https://derstandard.at/2000048426887/Was-Hofers-und-Van-der-Bellens-Anhaenger-auf-Facebook-sehen)
 * [Where the Candidates Stand on 2016’s Biggest Issues at New York Times](https://www.nytimes.com/interactive/2016/us/elections/candidates-on-the-issues.html)
 * [Which presidential candidate is winning the money race? - New York Times](https://www.nytimes.com/interactive/2016/us/elections/election-2016-campaign-money-race.html)
@@ -14,14 +17,17 @@
 * [US Election 2016 - Blue Feed, Red Feed at WSJ](http://graphics.wsj.com/blue-feed-red-feed/): Facebook Streams vergleichen
 
 ### Vorwahlen
+
 * [US Election 2016 - Delegates Count and Primaries at New York Times](https://www.nytimes.com/interactive/2016/us/elections/primary-calendar-and-results.html)
 * [US Election 2016 - Detailed Maps of Where Trump, Cruz, Clinton and Sanders Have Won at New York Times](https://www.nytimes.com/elections/2016/national-results-map): Maps of Primaries Results
 
 ### Prognosen
+
 * [Who will be president at New York Times](https://www.nytimes.com/interactive/2016/upshot/presidential-polls-forecast.html): Polls, State Estimates, other Predictions, possible Outcomes, Paths to the White House
 * [Who will win the presidency at 538](https://projects.fivethirtyeight.com/2016-election-forecast/): Map, State Lists, Polls, Hex Map, Path, Likeliyhoods
 
 ### Polls
+
 * [US Election 2016 Latest Election Polls at New York Times](https://www.nytimes.com/interactive/2016/us/elections/polls.html)
 * [Sonntagsfrage AT](http://strategieanalysen.at/umfragen/)
 * [UK Election 2015 at Guardian](https://www.theguardian.com/politics/ng-interactive/2015/apr/20/election-2015-constituency-map): Hex-Maps
@@ -29,6 +35,7 @@
 * [Neuwahl - NRW17](https://neuwal.com/wahlumfragen/wahlumfrage.php?uid=1336)
 
 ### Ergebnisse
+
 * [Wahlsprengel Top2 EU Wahl 2014](https://www.data.gv.at/anwendungen/wahlsprengel-top2-eu-wahl-2014-wien/): Karte
 * [US Presidential Election - Results at New York Times](https://www.nytimes.com/elections/results/president): Map, State Listings, 
 * [UK General Election 2017 Hex-Map](https://public.tableau.com/profile/matt.black#!/vizhome/UKgeneralelections2010-2017/UKelectiondata)
@@ -44,6 +51,7 @@
 * [UK EU-Referendum at Guardian](https://www.theguardian.com/politics/ng-interactive/2016/jun/23/eu-referendum-live-results-and-analysis): Hex-Maps, socio-economic Scatterplot, Story-based Maps, 
 * [Wahl-Ähnlichkeiten at Zeit Online](http://www.zeit.de/politik/deutschland/wahlland-2013): Ähnlichkeits-Karte, ([Tutorial](http://well-formed-data.net/archives/955/mapping-electionland))
 * [Bi-variate Choroplethen Karte](http://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/)
+* [Landtagswahl Niedersachsen 2013](http://nds2013.vis4.net/)
 
 ### Anderes
 * [How far is Europe swinging to the right?](https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-austria-hungary.html?_r=0): relative Bar-Charts, 

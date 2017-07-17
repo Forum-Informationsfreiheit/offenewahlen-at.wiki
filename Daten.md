@@ -1,4 +1,11 @@
+* [GESIS FDZ Wahlen](http://www.gesis.org/das-institut/kompetenzzentren/fdz-wahlen/)
+* [http://asv.informatik.uni-leipzig.de/download/sentiws.html](http://asv.informatik.uni-leipzig.de/download/sentiws.html)
+* [European Social Survey](http://www.europeansocialsurvey.org/)
+    * [Austria](http://www.europeansocialsurvey.org/data/country.html?c=austria)
+    * [Politics](http://www.europeansocialsurvey.org/data/themes.html?t=politics)
+
 ## Datenquellen
+
 * Landtags- und auch Gemeindratswahlen pro Bundesland: 
     * Burgenland: [https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp](https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp)
     * Kärnten: [http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen](http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen)

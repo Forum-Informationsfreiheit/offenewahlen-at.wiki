@@ -22,3 +22,19 @@ Projekte rund um Wahlen
 * [How Elections really work](https://www.nytimes.com/interactive/2016/04/04/us/politics/how-election-results-work.html)
 * [US Election 2016 at 538](https://fivethirtyeight.com/politics/elections/)
 * [NZZ: Die Qual der Wahl](https://soundcloud.com/nzz-at/clubabend-die-wahl-der-qual)
+
+## Ideen
+
+* App zum finden des nächstgelegenen Wahllokals
+* Visualisierungs-Toolkit: Grundbausteine für das einfache Erstellen interaktiver Diagramme bei Wahlen
+* Vergleich Landtag, EU, Kommunen
+* Was zählt meine Stimme? Abhängig vom Wohnort soll ein potenzieller (Meine Stimme / Anzahl Wahlberichtigter in Wahlbehörde) sowie ein wahrscheinlicher Impact-Faktor (meine Stimme / tatsächliche absolute Wahlbeteiligung) berechnet werden. Die Ausgabe wäre eine natürliche Zahl als Indikator in welchem Raum meine Stimme besonders wichtig ist.
+* Fraud Detection: Statistische Analyse der Daten um Betrug zu identifizieren
+* Wahlversprechen Tracker
+* Vorfälle: sammeln, visualisieren, analysieren
+* Mediale Unterstützung: Kann man sehen, welche Zeitungen/Medien wie nah an bestimmten Parteien stehen und sie durch Berichterstattung pushen? Gibts es evtl. Themen (Wohnungsbau), die bestimmte Medien besonders gern in Wahlzeiten thematisieren? (Bei der Oberösterreichwahl wurde die Flüchtlingskrise für alles verantwortlich gemacht)
+* Veränderung der Wahlsprengel-Zuschneidung nachvollziehen 
+* Wo werden Wahlplakate aufgestellt?
+* Wieviel kosten Wahlkampagnen?
+* Wer ist eigentlich zur Wahl zugelassen?
+* Welche Forderungen werden laut und wie stehen diese im Verhältnis zu Zahlen und Fakten?

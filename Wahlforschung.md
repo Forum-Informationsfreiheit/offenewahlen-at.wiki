@@ -1,14 +1,32 @@
-[http://derstandard.at/2000035850803/Wie-Waehlerstromanalysen-funktionieren?_blogGroup=4](http://derstandard.at/2000035850803/Wie-Waehlerstromanalysen-funktionieren?_blogGroup=4)
+Alles rund um Analysen und um die wissenschaftliche Beschäftigung mit Wahlen.
 
-* [NZZ: Die Qual der Wahl](https://soundcloud.com/nzz-at/clubabend-die-wahl-der-qual)
+**Inhaltsverzeichnis**
+- [Wahlforschung in Österreich](#wahlforschung-in-österreich)
+- [Forschungsbereiche](#forschungsbereiche)
+- [Analyse](#analysen)
+- [Methoden](#methoden)
+- [Literatur](#literatur)
+- [Daten](#daten)
+- [Institutionen](#institutionen)
+- [Open Science](#open-science)
 
-[http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/](http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/)
+**Grundsätzliches**
+* [Wikipedia](https://de.wikipedia.org/wiki/Wahlforschung)
 
-[Wikipedia](https://de.wikipedia.org/wiki/Wahlforschung)
+## Wahlforschung in Österreich
+
+**PolitikwissenschaftlerInnen** aus Spreadsheet importieren
+
+**Institutionen**
+* Institut für empirische Sozialforschung GmbH
+* [Autnes](http://www.autnes.at/?q=de)
+* [SORA](http://www.sora.at/themen/wahlverhalten.html)
+* [Österreichische Gesellschaft für Politikwissenschaft](http://www.oegpw.at/de/)
+* [Institut für Strategieanalyse](http://www.strategieanalysen.at/)
+* Verband der Marktforscher Österreichs (VMÖ)
+* [Urnengänge](http://urnengang.fh-joanneum.at/)
 * [Institut für Strategieanalysen](http://strategieanalysen.at/)
-* [Wahlanaysle](http://www.wahlanalyse.com/)
-
-[Fact Checks of the 2016 US Election at New York Times](https://www.nytimes.com/interactive/2016/us/elections/fact-check.html)
+* [Wahlanalyse](http://www.wahlanalyse.com/)
 
 ## Forschungsbereiche
 
@@ -25,7 +43,9 @@
 
 * [Wahlkarten und Urnenwahl - Anteilsdifferenzen](http://www.wahlanalyse.com/)
 * Jakob-Moritz Eberl: Es gab in seiner Studie keinen offensichtlichen Zusammenhang zwischen bezahlten Inseraten und Berichterstattung im Medium.
-* [http://drawingdata.net/soge2016/](http://drawingdata.net/soge2016/)
+* [Drawingdata.net - Sommergespräche 2016](http://drawingdata.net/soge2016/)
+* [Was Austria’s presidential election really a vote against populism?](http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/)
+* [Fact Checks of the 2016 US Election at New York Times](https://www.nytimes.com/interactive/2016/us/elections/fact-check.html)
 
 ## Methoden
 
@@ -36,7 +56,7 @@
 * Hochrechnungen
 * Schätzungen auf Basis von Modellen
 
-# Literatur
+## Literatur
 
 * Medienzentrierte Demokratien: Befunde, Trends, Perspektiven : Festschrift für Fritz Plasser / Ferdinand Karlhofer ... (Hg.), 2013.  ([Amazon](https://www.amazon.de/Medienzentrierte-Demokratien-Perspektiven-Festschrift-Univ-Prof/dp/3708909895))
 * Medienzentrierte Demokratien: Befunde, Trends, Perspektiven: Festschrift für Univ.-Prof. Dr. Fritz Plasser ([Amazon](https://www.amazon.de/Medienzentrierte-Demokratien-Perspektiven-Festschrift-Univ-Prof/dp/3708909895))
@@ -65,67 +85,44 @@
 * [http://www.scholarsstrategynetwork.org/podcast/polls-polls-polls](http://www.scholarsstrategynetwork.org/podcast/polls-polls-polls)
 * [http://lineardigressions.com/episodes/2016/8/21/how-the-polls-got-brexit-wrong](http://lineardigressions.com/episodes/2016/8/21/how-the-polls-got-brexit-wrong)
 * [Why Elections are a terrible Showcase for Data Science](http://blog.drivendata.org/2016/12/21/election-data/)
+* [Wie Wählerstromanalysen funktionieren - derStandard.at](http://derstandard.at/2000035850803/Wie-Waehlerstromanalysen-funktionieren?_blogGroup=4)
+* [NZZ: Die Qual der Wahl](https://soundcloud.com/nzz-at/clubabend-die-wahl-der-qual)
 
-## Politikwissenschaftler_innen
-aus Spreadsheet exportieren.
+### Journals
 
-## Ressourcen
+**Open Access**
+* [Social Science Open Access Repository](http://www.ssoar.info/)
+* [Open Journal of Political Science](http://www.scirp.org/journal/ojps/)
+* [The Open Political Science Journal](http://benthamopen.com/topolisj/home)
 
-* [http://urnengang.fh-joanneum.at/](http://urnengang.fh-joanneum.at/)
-* [http://election.princeton.edu/](http://election.princeton.edu/) 
+**Non-open Access**
+* [International Journal of Political Science ](https://www.arcjournals.org/international-journal-of-political-science): wichtiges Journal
+* [Electoral Studies](http://www.journals.elsevier.com/electoral-studies)
 
 ## Daten
 
-* [GESIS FDZ Wahlen](http://www.gesis.org/das-institut/kompetenzzentren/fdz-wahlen/)
-* [http://asv.informatik.uni-leipzig.de/download/sentiws.html](http://asv.informatik.uni-leipzig.de/download/sentiws.html)
-* [European Social Survey](http://www.europeansocialsurvey.org/)
-    * [Austria](http://www.europeansocialsurvey.org/data/country.html?c=austria)
-    * [Politics](http://www.europeansocialsurvey.org/data/themes.html?t=politics)
+siehe [Daten](https://github.com/OKFNat/offenewahlen-at/wiki/Daten).
 
-## Organisationen
+## Institutionen
 
-AT
-* Institut für empirische Sozialforschung GmbH
-* [Autnes](http://www.autnes.at/?q=de)
-* [SORA](http://www.sora.at/themen/wahlverhalten.html)
-* [Österreichische Gesellschaft für Politikwissenschaft](http://www.oegpw.at/de/)
-* [Institut für Strategieanalyse](http://www.strategieanalysen.at/)
-* Verband der Marktforscher Österreichs (VMÖ)
+**Österreich** siehe oben.
 
-DE
+
+**Deutschland**
 * [Institut für Wahl-, Sozial- und Methodenforschung](http://www.wahlforschung.de/)
 
-USA
+**USA**
 * American Political Science Association (APSA)
 * International Political Science Association (IPSA)
 * World Association for Public Opinion Research ([WAPOR](https://de.wikipedia.org/wiki/WAPOR))
 * International Association of Political Consultants (IAPC)
 * [Global Network of Domestic Election Monitors (GNDEM)](http://www.gndem.org/)
 * [The Center for Electoral Forensics](http://www.electoralforensics.org/)
+* [Princeton](http://election.princeton.edu/) 
 
 ## Open Science
 
-Wichtiges journal: [https://www.arcjournals.org/international-journal-of-political-science](https://www.arcjournals.org/international-journal-of-political-science)
-
-[http://www.scimagojr.com/journalrank.php](http://www.scimagojr.com/journalrank.php)
-
-[http://ip-science.thomsonreuters.com/cgi-bin/jrnlst/jloptions.cgi?PC=SS](http://ip-science.thomsonreuters.com/cgi-bin/jrnlst/jloptions.cgi?PC=SS)
-
-[https://politicalsciencereplication.wordpress.com/](https://politicalsciencereplication.wordpress.com/)
-
-[http://www.bitss.org/](http://www.bitss.org/)
-
-[http://benthamopen.com/topolisj/home](http://benthamopen.com/topolisj/home)
-
-[http://sgo.sagepub.com/collection/political-science](http://sgo.sagepub.com/collection/political-science)
-
-[http://www.ssoar.info/](http://www.ssoar.info/)
-
-[http://www.scirp.org/journal/ojps/](http://www.scirp.org/journal/ojps/)
-
-[https://www.thecommonsjournal.org/](https://www.thecommonsjournal.org/)
-
-[http://izajom.springeropen.com/](http://izajom.springeropen.com/)
-
-[http://www.journals.elsevier.com/electoral-studies](http://www.journals.elsevier.com/electoral-studies)
-
+* [Scimago Journal & Country rank](http://www.scimagojr.com/journalrank.php)
+* [Political Science Replication](https://politicalsciencereplication.wordpress.com/)
+* [Berkeley Initiative for Transparency in the Social Sciences](http://www.bitss.org/)
+ 

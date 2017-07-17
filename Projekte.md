@@ -3,13 +3,13 @@ Projekte rund um Wahlen
 ## Projekte
 
 * [Neuwal](https://neuwal.com/)
+* [Wahlbeobachtung.org](http://www.wahlbeobachtung.org/)
 * [Zur Politik](http://zurpolitik.com/)
+* [Wahlkabine.at](http://wahlkabine.at/)
 * [National Democratic Institute: Elections](https://www.ndi.org/what-we-do/elections): NDI has published numerous handbooks and manuals on various aspects and methodologies of citizen election observation, available at[ https://www.ndi.org/elections](https://www.ndi.org/elections)
 * [Transparency International AT: Projekt Parteienfinanzierung](https://www.ti-austria.at/was-wir-tun/antikorruptions-projekte/projekt-parteienfinanzierung/)
 * [Voting Information Project](https://www.votinginfoproject.org/)
-* [Wahlkabine.at](http://wahlkabine.at/)
 * [USWahl2016.at](http://www.uswahl2016.at/)
-* [Wahlbeobachtung.org](http://www.wahlbeobachtung.org/)
 
 ## Open Data
 
@@ -20,20 +20,23 @@ Projekte rund um Wahlen
 * [Open Elections Data](http://www.openelectiondata.net/en/)
 
 ## Analysen
-* [Fact Checks of the 2016 US Election at New York Times](https://www.nytimes.com/interactive/2016/us/elections/fact-check.html)
+
+siehe [Wahlforschung](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlforschung)
 
 ## Visulisierungen
-* [Dawingdata](http://www.drawingdata.net/)
+
+siehe [Visualisierungen](https://github.com/OKFNat/offenewahlen-at/wiki/Visualisierungen)
 
 ## Apps
+
 * [Wahllokal finden](https://tom.cologne.codefor.de/wahlgebiet/)
 * [Wahllinie](https://www.data.gv.at/anwendungen/wahllinie/)
 
 ## Media
+
 * [Election Podcast at New York Times](https://www.nytimes.com/column/run-up-election-podcast)
 * [How Elections really work](https://www.nytimes.com/interactive/2016/04/04/us/politics/how-election-results-work.html)
 * [US Election 2016 at 538](https://fivethirtyeight.com/politics/elections/)
-* [NZZ: Die Qual der Wahl](https://soundcloud.com/nzz-at/clubabend-die-wahl-der-qual)
 
 ## Ideen
 

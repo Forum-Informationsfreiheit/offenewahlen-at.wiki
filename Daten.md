@@ -4,10 +4,10 @@ Wahlen und Daten - von offen bis geschlossen, von Verwaltung bis Wissenschaft, v
 - [Datenquelle](#datenquellen)
 - [Datenqualität](#datenqualität)
 - [Datenstandard](#datenstandard)
-- [Liste an Daten](#liste-an-Daten)
-- [Diskussion UrheberInnenrecht](#diskussion-UrheberInnenrecht)
+- [Liste an Daten](#liste-an-daten)
+- [Diskussion UrheberInnenrecht](#diskussion-UurheberInnenrecht)
 - [Software](#software)
-- [Beispiel Georgien](#beispiel-Georgien)
+- [Beispiel Georgien](#beispiel-georgien)
 
 ## Datenquellen
 

@@ -6,6 +6,7 @@
 * [Institut für Strategieanalysen](http://strategieanalysen.at/)
 * [Wahlanaysle](http://www.wahlanalyse.com/)
 
+[Fact Checks of the 2016 US Election at New York Times](https://www.nytimes.com/interactive/2016/us/elections/fact-check.html)
 
 ## Forschungsbereiche
 

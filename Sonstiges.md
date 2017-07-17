@@ -8,3 +8,12 @@
 * [CCC Kampagne gegen Wahlcomputer](http://wahlcomputer.ccc.de/)
 * [verifiedvoting.org](https://www.verifiedvoting.org/)
 * [Papierwahl.at](https://papierwahl.at/)
+
+
+## Election Hacking
+
+## Social Bots
+
+
+
+

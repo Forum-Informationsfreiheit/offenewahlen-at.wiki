@@ -1,7 +1,7 @@
 Alles rund um Analysen und um die wissenschaftliche Beschäftigung mit Wahlen.
 
 **Inhaltsverzeichnis**
-- [Wahlforschung in Österreich](#wahlforschung-in-österreich)
+- [Wahlforschung in Österreich](#wahlforschung-in-Österreich)
 - [Forschungsbereiche](#forschungsbereiche)
 - [Analyse](#analysen)
 - [Methoden](#methoden)

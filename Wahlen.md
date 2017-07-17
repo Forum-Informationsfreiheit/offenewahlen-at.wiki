@@ -14,8 +14,6 @@ The will of the people, expressed through their ballots, provides the basis of a
 Graphic by ACE Project (CC by-sa 4.0)
 
 ## Wahlen in AT
-* [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/)
-* Verhältniswahlrecht
-* Österreichische Staatsbürger_innen wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben
-* Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.
+Nähere Infos zum Wahlrecht auf der [Wiki-Page](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlrecht).
 
+Das [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/) ist die Bundeswahlbehörde und richtet somit die bundesweiten Wahlen aus. Es besteht in Österreich ein **Verhältniswahlrecht**. Österreichische Staatsbürger_innen sind, wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben, wahlberechtigt. Passives Wahlrecht, also die Möglichkeit sich als KandidatIn aufzustellen und gewählt zu werden, ist ab dem 18. Lebensjahr, für die Bundespräsidentenwahl ab 35.

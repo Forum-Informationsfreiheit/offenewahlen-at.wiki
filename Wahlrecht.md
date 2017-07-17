@@ -1,15 +1,18 @@
+**Inhaltsverzeichnis**
 - [Wahlgrundsätze](#wahlgrundsätze)
 - [Wahlrecht](#wahlrecht)
 - [Wahlbehörde](wahlbehörde)
-- [Wahlkreiseinteilung]()
-- [Wahlkarte]()
-- [Wahlen]()
+- [Wahlkreiseinteilung](wahlkreiseinteilung)
+- [Wahlkarte](wahlkarte)
+- [Wahlen](wahlen)
 
+**Grundsätzliches**
 * Verhältniswahlrecht
 * Österreichische Staatsbürger_innen wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben
 * Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.
 
 ## Wahlgrundsätze
+
 ### Allgemeines Wahlrecht
 
 Alle **österreichischen Staatsbürgerinnen/österreichischen Staatsbürger**, die das Wahlalter erreicht haben, haben grundsätzlich das **Recht zu wählen (aktives Wahlrecht) und gewählt zu werden (passives Wahlrecht)**. Gewählt werden können der[ Bundespräsident](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320611.html#Bundespraesident) sowie die Abgeordneten in die "Allgemeinen Vertretungskörper" (auf Bundesebene der[ Nationalrat](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320610.html#Nationalrat), auf Landesebene die[ Landtage](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320620.html#Landtag), auf Gemeindeebene der[ Gemeinderat](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320621.html#GemeindeBuergermeister) sowie die von Österreich zu entsendenden[ Mitglieder zum Europäischen Parlament](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320630.html)). In einigen Bundesländern können Staatsbürgerinnen/Staatsbürger auch die Bürgermeisterin/den Bürgermeister wählen.

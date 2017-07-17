@@ -18,7 +18,14 @@ Die anderen Repositorien:
 * [OKFNat/offenewahlen-nrw17](https://github.com/OKFNat/offenewahlen-nrw17): Visualisierungs-Projekt zur Nationalratswahl 2017
 * [OKFNat/offenewahlen-website](https://github.com/OKFNat/offenewahlen-website): offenewahlen.at Website
 
+## Grundsätzliches
+
+* Verhältniswahlrecht
+* Österreichische Staatsbürger_innen wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben
+* Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.
+
 ## Ideen
+
 * App zum finden des nächstgelegenen Wahllokals
 * Visualisierungs-Toolkit: Grundbausteine für das einfache Erstellen interaktiver Diagramme bei Wahlen
 * Vergleich Landtag, EU, Kommunen
@@ -34,6 +41,7 @@ Die anderen Repositorien:
 * Welche Forderungen werden laut und wie stehen diese im Verhältnis zu Zahlen und Fakten?
 
 ## Ressourcen
+
 * [BMI - Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)
 * [Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)
 * [Help.gv.at](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320000.html)

@@ -3,6 +3,9 @@
 [http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/](http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/)
 
 [Wikipedia](https://de.wikipedia.org/wiki/Wahlforschung)
+* [Institut für Strategieanalysen](http://strategieanalysen.at/)
+* [Wahlanaysle](http://www.wahlanalyse.com/)
+
 
 ## Forschungsbereiche
 

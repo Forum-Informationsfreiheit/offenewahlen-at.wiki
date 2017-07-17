@@ -29,3 +29,4 @@ Hier findest du alle Ressourcen zum Projekt Offene Wahlen Österreich ([offenewa
 * [BMI - Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)
 * [Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)
 * [Help.gv.at](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320000.html)
+* [Stadt Wien - Wahlen](https://www.wien.gv.at/politik/wahlen/index.html)

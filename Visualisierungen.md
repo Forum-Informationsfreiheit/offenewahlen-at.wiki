@@ -1,12 +1,35 @@
+Informationen zu Visualisierungen: Beispiele, Praktisches etc.
 
-## Beispiele
+**Inhaltsverzeichnis**
+* [Projekte](#projekte)
+* [Visualisierungs-Arten](#visualisierungs-arten)
+* [Beispiele](#beispiele)
+* [Tipps Flooh Perlot](#tipps-flooh-perlot)
 
-### Projekte
+## Projekte
 
 * [Dawingdata](http://www.drawingdata.net/)
 * [wahl.furt.at](http://wahl.furt.at/)
 * [austromorph](https://austromorph.space/)
 * [Wahlanaysle](http://www.wahlanalyse.com/)
+* New York Times
+* Guardian
+* Washington Post
+* FiveThirtyEight
+
+## Visualisierungs-Arten
+
+* Minima-Maxima Auflistungen. 
+* Wahlbeteiligung
+* Kandidat_innen
+* Zugewinn/Verlust letze Wahl
+* Ergebnisse nach Parteien/Kandidat_innen
+* Wahlbeteiltung
+* Gewinner
+
+All statistics here can be split by demographics and by geography (using maps); probably gives some nice insights; i would especially be interested in doing something with maps (jonas)
+
+## Beispiele
 
 ### Kampagnen
 
@@ -59,19 +82,8 @@
 * [How Obama won Re-election at New York Times](v): Wählerstrom-Karte, 
 * [Frequencies Calender at Drawingdata](http://drawingdata.net/cal/)
 
-## Visualisierungs-Arten
-
-* Minima-Maxima Auflistungen. 
-* Wahlbeteiligung
-* Kandidat_innen
-* Zugewinn/Verlust letze Wahl
-* Ergebnisse nach Parteien/Kandidat_innen
-* Wahlbeteiltung
-* Gewinner
-
-All statistics here can be split by demographics and by geography (using maps); probably gives some nice insights; i would especially be interested in doing something with maps (jonas)
-
 ## Tools
+
 * [ColorBrewer](http://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3)
 * [Colorpicker](http://tristen.ca/hcl-picker/#/hlc/6/1.05/CAF270/453B52)
 * [GIMP](https://www.gimp.org/)

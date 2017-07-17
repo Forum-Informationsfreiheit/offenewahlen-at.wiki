@@ -1,3 +1,10 @@
+- [Wahlgrundsätze](#Wahlgrundsätze)
+- [Wahlrecht](#Wahlrecht)
+- [Wahlbehörde]()
+- [Wahlkreiseinteilung]()
+- [Wahlkarte]()
+- [Wahlen]()
+
 * Verhältniswahlrecht
 * Österreichische Staatsbürger_innen wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben
 * Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.

@@ -81,6 +81,7 @@ All statistics here can be split by demographics and by geography (using maps); 
 * [Slopegraphs](http://charliepark.org/slopegraphs/)
 * [How Obama won Re-election at New York Times](v): Wählerstrom-Karte, 
 * [Frequencies Calender at Drawingdata](http://drawingdata.net/cal/)
+* [New Map Explores the History of Presidential Trips Abroad](http://news.nationalgeographic.com/2017/05/president-trip-abroad-map-history/)
 
 ## Tools
 

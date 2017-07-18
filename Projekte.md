@@ -18,6 +18,7 @@ Projekte rund um Wahlen
 * [Open Elections](https://blog.openelections.net/): Projekt, das Metadaten und Daten zu US-Wahlergebnisssen crowdsourced und Tools dazu entwickelt.
 * [Sunlight Foundation: Open Data Policy Guidelines](https://sunlightfoundation.com/opendataguidelines/)
 * [Open Elections Data](http://www.openelectiondata.net/en/)
+* [Wahlinfo e.V.](http://wahlinfoplus.de/): Verein für Wahlportale und OpenData im politischen Kontext.
 
 ## Analysen
 

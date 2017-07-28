@@ -11,6 +11,7 @@ Projekte rund um Wahlen
 * [Voting Information Project](https://www.votinginfoproject.org/)
 * [USWahl2016.at](http://www.uswahl2016.at/)
 
+
 ## Open Data
 
 * [Open Definition](http://opendefinition.org/)

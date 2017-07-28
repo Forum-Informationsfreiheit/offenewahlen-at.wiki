@@ -75,8 +75,9 @@ All statistics here can be split by demographics and by geography (using maps); 
 * [Wahl-Ähnlichkeiten at Zeit Online](http://www.zeit.de/politik/deutschland/wahlland-2013): Ähnlichkeits-Karte, ([Tutorial](http://well-formed-data.net/archives/955/mapping-electionland))
 * [Bi-variate Choroplethen Karte](http://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/)
 * [Landtagswahl Niedersachsen 2013](http://nds2013.vis4.net/)
-
+* [Mapping two faces of the 2015 Vienna elections](http://www.metropop.eu/two-faces-of-vienna-elections.html)
 ### Anderes
+* [Vienna’s electorate gap — district by district](http://www.metropop.eu/vienna-electorate-map/)
 * [How far is Europe swinging to the right?](https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-austria-hungary.html?_r=0): relative Bar-Charts, 
 * [Slopegraphs](http://charliepark.org/slopegraphs/)
 * [How Obama won Re-election at New York Times](v): Wählerstrom-Karte, 

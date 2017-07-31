@@ -10,6 +10,7 @@ Projekte rund um Wahlen
 * [Transparency International AT: Projekt Parteienfinanzierung](https://www.ti-austria.at/was-wir-tun/antikorruptions-projekte/projekt-parteienfinanzierung/)
 * [Voting Information Project](https://www.votinginfoproject.org/)
 * [USWahl2016.at](http://www.uswahl2016.at/)
+* [GotToVote Kenya](https://kenya.gottovote.cc/)
 
 
 ## Open Data

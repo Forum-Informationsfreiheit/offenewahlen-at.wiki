@@ -38,6 +38,8 @@ Die nächsten Wahlen ([Wikipedia](https://de.wikipedia.org/wiki/Wahltermine_in_%
 15. Gemeinderatswahlen Oberösterreich 2020
 16. Gemeinderatswahlen Kärnten 2021
 
+Mehr siehe [SORA Wahlkalendar](http://www.sora.at/suche-download/wahlkalender.html).
+
 Weitere Wahlen
 * ÖH Wahlen
 * Wirtschaftskammer Wahlen
@@ -46,3 +48,23 @@ Weitere Wahlen
 * Volksabstimmungen
 
 Nähere Infos zum Wahlrecht auf der [Wiki-Page](https://github.com/OKFNat/offenewahlen-at/wiki/Wahlrecht).
+
+### Nationalratswahlen
+
+### Bundespräsidentschaftswahlen
+
+### Landtagswahlen 
+
+#### Oberösterreich
+
+**2015**
+
+[SORA Wahlanalyse Landtagswahl Oberösterreich 2015](http://www.sora.at/themen/wahlverhalten/wahlanalysen/ltw-ooe15.html)
+
+[Wikipedia](https://de.wikipedia.org/wiki/Landtagswahl_in_Ober%C3%B6sterreich_2015)
+
+132.000 Wahlkarten-Beantragungen = 12% der Wahlberechtigten.
+
+### Gemeinderatswahlen
+
+#### Oberösterreich

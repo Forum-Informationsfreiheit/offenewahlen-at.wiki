@@ -41,6 +41,124 @@ Alles rund um Analysen und um die wissenschaftliche Beschäftigung mit Wahlen.
 
 ## Analysen
 
+#### Wählerstromanalyse
+
+Umfragen am Wahltag. Normalerweise Vergleich zur vorhergehende Wahl. Wieviele sind von den anderen Parteien und von den Nicht-WählerInnen gekommen, wieviele sind zu den anderen Parteien und Nicht-WählerInnen gegangen. In absoluten wie in relativen Zahlen.
+
+* Erfassungsart: Umfrage
+* Zeitpunkt: Wahltag
+
+### Demografische Analysen
+
+* Erfassungsart: Umfrage
+* Zeitpunkt: Wahltag
+
+**Formale Bildung**
+
+Pflichtschule, Lehre, BMS, Matura, Universität
+
+**Geschlecht**
+
+Mann, Frau
+
+**Alter**
+
+<= 29 Jahre, 30 - 59 Jahre, >= 60 Jahre
+
+**Arbeitsverhältnis**
+
+ArbeiterIn, AngestellteR, PensionistIn
+
+### Meinungen
+
+**Entwicklung der Region**
+* Frage: "Hat sich XXX in den vergangenen YYY Jahren aus Ihrer Sicht eher positiv entwickelt, hat es sich eher negativ entwickelt oder hat sich nichts verändert?"
+* Erfassungsart: Umfrage
+* Zeitpunkt: Wahltag, vor Wahl
+* Zeitraum YYY: seit letzter Wahl oder Zeitraum
+* Raum XXX: Wahlregion
+* Antwortmöglichkeiten
+  * hat sich eher positiv entwickelt
+  * hat sich eher negativ entwickelt
+  * hat sich nichts verändert
+
+**Zufriedenheit mit politischer Arbeit**
+* Frage: "Wie zufrieden sind Sie mit der Zusammenarbeit von XXX und YYY in ZZZ?"
+* Erfassungsart: Umfrage
+* Zeitpunkt: Wahltag, vor Wahl
+* Zeitraum: letzte Koalitionsperiode
+* Raum: 
+  * Wahlregion: "mit der Arbeit der AAA..."
+  * optional: "mit der Arbeit der Bundesregierung...". Wenn Stimmung zwischen Landes- und Bundesregierung verglichen werden will.
+* Antwortmöglichkeiten:
+  * sehr zufrieden
+  * eher zufrieden
+  * eher nicht zufrieden
+  * gar nicht zufrieden
+
+### Themen
+
+**Diskussions-Umfang**
+
+* Frage: "Haben sie im Wahlkamp über folgende Themen sehr, ziemlich, wenig oder gar nicht diskutiert?"
+* Erfassungsart: Umfrage
+* Zeitpunkt: Wahltag
+* Unterteilungen: 
+  * Gesamt
+  * je Partei
+* Antwortmöglichkeiten: Liste an Themen
+  * Flüchtlinge und Asyl
+  * Sicherheit und Kriminalität
+  * Wirtschaft und Arbeitsplätze
+  * Kosten des täglichen Lebens
+  * Gesundheit und Pflege
+  * Bildung und Schule
+  * Wohnen und Mieten
+  * Umweltschutz
+  * Verkehr
+
+### Emotionen
+
+**Gefühle hinsichtlich der Fähigkeit...**
+* Frage: Welches Geühl haben Sie in Bezug darauf, dass die Politik den folgenden Herausforderungen gewachsen ist - Zuversicht, Sorge oder Ärger?"
+* Erfassungsart: Umfrage
+* Zeitpunkt: Wahltag, vor Wahl
+* Unterteilungsmöglichkeiten: je nach Partei
+* Antwortmöglichkeiten X
+  * Zuversicht
+  * Sorge
+  * Ärger
+* Antwortmöglichkeit Y (exemplarisch)
+  * Lebensqualität in ZZ zu gewährleisten
+  * Herausforderungen am Arbeitsmarkt zu bewältigen
+  * Herausforderungen bie der Aufnahme von Kriegsflüchtlingen zu bewältigen
+  * Herausforderungen bei der Integration von Flüchtlingen und Zuwanderern zu bewältigen
+
+**Gefühle hinsichtlich bewältigung von XXX durch die Politik..."
+* Abfragen, welche Gefühle die Parteien bzgl. eines gewissen Themas auslösen
+* Antwortmöglichkeiten X
+  * Zuversicht
+  * Sorge
+  * Ärger
+* Antwortmöglichkeiten: Parteien
+
+### Wahlmotive
+
+* Frage: "Welche Partei hat..."
+* Erfassungsart: Umfrage
+* Zeitpunkt: Wahltag, vor Wahl
+* Unterteilung
+  * von allen Auswahlmöglichkeiten
+  * von der eigens gewählten Partei
+* Antwortmöglichkeiten (exemplarisch)
+  * den besten Spitzenkandidaten
+  * die besten Vorschläge für die Zukunft RAUM's
+  * bisher die beste Arbeit geleistet
+  * die besten Kompetenzen um die aktuelle Flüchtlingssituation zu bewältigen
+  * die besten Konzepte um die Integartion von Flüchtlingen und Zuwanderern zu ermöglichen
+
+### Sonstiges
+
 * [Wahlkarten und Urnenwahl - Anteilsdifferenzen](http://www.wahlanalyse.com/)
 * Jakob-Moritz Eberl: Es gab in seiner Studie keinen offensichtlichen Zusammenhang zwischen bezahlten Inseraten und Berichterstattung im Medium.
 * [Drawingdata.net - Sommergespräche 2016](http://drawingdata.net/soge2016/)

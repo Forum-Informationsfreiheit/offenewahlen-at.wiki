@@ -41,7 +41,7 @@ Alles rund um Analysen und um die wissenschaftliche Beschäftigung mit Wahlen.
 
 ## Analysen
 
-#### Wählerstromanalyse
+### Wählerstromanalyse
 
 Umfragen am Wahltag. Normalerweise Vergleich zur vorhergehende Wahl. Wieviele sind von den anderen Parteien und von den Nicht-WählerInnen gekommen, wieviele sind zu den anderen Parteien und Nicht-WählerInnen gegangen. In absoluten wie in relativen Zahlen.
 
@@ -174,6 +174,12 @@ ArbeiterIn, AngestellteR, PensionistIn
 * Agreggatdatenanalyse
 * Hochrechnungen
 * Schätzungen auf Basis von Modellen
+
+**Datenerfassung**
+* via Telefonanruf
+* direkte persönliche Befragung
+* Ausfüllen eines Papier-Fragebogen
+* Ausfüllen einer Online-Umfrage (z. B. Google Forms)
 
 ## Literatur
 

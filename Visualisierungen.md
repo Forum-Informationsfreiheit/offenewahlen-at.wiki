@@ -56,6 +56,7 @@ All statistics here can be split by demographics and by geography (using maps); 
 * [UK Election 2015 at Guardian](https://www.theguardian.com/politics/ng-interactive/2015/apr/20/election-2015-constituency-map): Hex-Maps
 * [Neuwahl](https://neuwal.com/wahlumfragen/index.php?cid=1)
 * [Neuwahl - NRW17](https://neuwal.com/wahlumfragen/wahlumfrage.php?uid=1336)
+* [ Clinton and Trump’s demographic tug of war ](https://www.washingtonpost.com/graphics/politics/2016-election/the-demographic-groups-fueling-the-election/)
 
 ### Ergebnisse
 

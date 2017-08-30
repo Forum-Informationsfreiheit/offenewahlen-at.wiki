@@ -183,6 +183,8 @@ ArbeiterIn, AngestellteR, PensionistIn
 
 ## Literatur
 
+* [Dagegen sein ist nicht genug](https://www.amazon.de/Dagegen-sein-ist-nicht-genug/dp/3218009944)
+* [Spin Doktoren in Österreich: Die Praxis amerikanischer Wettkampfberater. Was sie können, wen sie beraten, wie sie arbeiten](https://www.amazon.de/Spin-Doktoren-%C3%96sterreich-amerikanischer-Wettkampfberater/dp/382588645X)
 * Medienzentrierte Demokratien: Befunde, Trends, Perspektiven : Festschrift für Fritz Plasser / Ferdinand Karlhofer ... (Hg.), 2013.  ([Amazon](https://www.amazon.de/Medienzentrierte-Demokratien-Perspektiven-Festschrift-Univ-Prof/dp/3708909895))
 * Medienzentrierte Demokratien: Befunde, Trends, Perspektiven: Festschrift für Univ.-Prof. Dr. Fritz Plasser ([Amazon](https://www.amazon.de/Medienzentrierte-Demokratien-Perspektiven-Festschrift-Univ-Prof/dp/3708909895))
 * Politik auf amerikanisch: Wahlen und politischer Wettbewerb in den USA, 2005 ([Amazon](https://www.amazon.de/Politik-auf-amerikanisch-politischer-Wettbewerb/dp/3214083309))

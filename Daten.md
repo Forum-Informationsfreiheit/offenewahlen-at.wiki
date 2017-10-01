@@ -9,18 +9,16 @@ Wahlen und Daten - von offen bis geschlossen, von Verwaltung bis Wissenschaft, v
 * [Software](#software)
 * [Beispiel Georgien](#beispiel-georgien)
 
-## Datenquellen
-
-### Wahlergebnisse
+## Wahlergebnisse
 
 Generell sind die Ergebnisse auf der Website des [Bundesministeriums für Inneres](http://www.bmi.gv.at/412/) zu finden. Die unter einer freien Lizenz stehenden Ergebnisse werden auf [data.gv.at](http://data.gv.at/) veröffentlicht. 
 
-#### Bundeswahlen (BMI)
+### Bundeswahlen (BMI)
 
 * EU Wahl [2014](https://www.data.gv.at/katalog/dataset/2b10a91b-51d5-4e34-b992-8fd3a3121f0d) → nicht auf Sprengelebene, nicht UTF8
 * [NRW13](https://www.data.gv.at/katalog/dataset/09716341-2bea-4298-9525-e936d8247d19)
 
-#### Land Niederösterreich
+### Land Niederösterreich
 
 **LTW**
 * [2008](https://www.data.gv.at/katalog/dataset/ad0033dd-231e-440f-936f-1d6eecc50018): Latin1, schlechter Header, nicht auf Sprengelebene
@@ -34,7 +32,7 @@ Generell sind die Ergebnisse auf der Website des [Bundesministeriums für Innere
 * 2005: nicht auf Sprengelebene
 * 2010: nicht auf Sprengelebene
 
-#### Land Wien
+### Land Wien
 
 [Stadt Wien](https://www.wien.gv.at/politik/wahlen/index.html)
 
@@ -55,39 +53,39 @@ Generell sind die Ergebnisse auf der Website des [Bundesministeriums für Innere
 * 2015
 * 2016
 
-#### Burgenland
+### Burgenland
 
 [Land Burgenland](https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp)
 
-#### Kärnten
+### Kärnten
 
 [Land Kärnten](https://www.ktn.gv.at/Land/Wahlen)
 
-#### Niederösterreich
+### Niederösterreich
 
 [Land Niederösterreich](http://www.noe.gv.at/Politik-Verwaltung/Wahlen.html)
 
-#### Oberösterreich
+### Oberösterreich
 
 [Land Oberösterreich](http://www.land-oberoesterreich.gv.at/12754.htm) 
 
-#### Salzburg
+### Salzburg
 
 [Land Salzburg](https://www.salzburg.gv.at/pol/wahl)
 
-#### Steiermark
+### Steiermark
 
 [Land Steiermark](http://www.verwaltung.steiermark.at/cms/beitrag/11679987/74837604/) 
 
-#### Tirol
+### Tirol
 
 [Land Tirol](https://wahlen.tirol.gv.at/)
 
-#### Vorarlberg
+### Vorarlberg
 
 [Land Vorarlberg](http://www.vorarlberg.at/wahlen)
 
-### Wissenschaft
+## Wissenschaft
 
 * [GESIS FDZ Wahlen](http://www.gesis.org/das-institut/kompetenzzentren/fdz-wahlen/)
 * [http://asv.informatik.uni-leipzig.de/download/sentiws.html](http://asv.informatik.uni-leipzig.de/download/sentiws.html)
@@ -98,7 +96,7 @@ Generell sind die Ergebnisse auf der Website des [Bundesministeriums für Innere
 * [Rechnungshof](http://www.rechnungshof.gv.at/sonderaufgaben/parteiengesetz.html)
 * [European Election Database](http://www.nsd.uib.no/european_election_database/country/austria/)
 
-### Weitere Daten
+## Weitere Daten
 
 * [Parlament](https://www.parlament.gv.at/WWER/NR/)
 * [EveryPolitician](http://everypolitician.org/)

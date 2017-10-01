@@ -1,66 +1,91 @@
 Wahlen und Daten - von offen bis geschlossen, von Verwaltung bis Wissenschaft, von Formaten bis zu Software zum Verwenden. 
 
 **Inhaltsverzeichnis**
-- [Datenquelle](#datenquellen)
-- [Datenqualität](#datenqualität)
-- [Datenstandard](#datenstandard)
-- [Liste Daten](#liste-daten)
-- [Diskussion UrheberInnenrecht](#diskussion-urheberinnenrecht)
-- [Software](#software)
-- [Beispiel Georgien](#beispiel-georgien)
+* [Datenquelle](#datenquellen)
+* [Datenqualität](#datenqualität)
+* [Datenstandard](#datenstandard)
+* [Liste Daten](#liste-daten)
+* [Diskussion UrheberInnenrecht](#diskussion-urheberinnenrecht)
+* [Software](#software)
+* [Beispiel Georgien](#beispiel-georgien)
 
 ## Datenquellen
 
-### Open Data 
+### Wahlergebnisse
 
-Hier sind die bekannten Open Data Datensätze aufgelistet (5. Juli 2016). 
+Generell sind die Ergebnisse auf der Website des [Bundesministeriums für Inneres](http://www.bmi.gv.at/412/) zu finden. Die unter einer freien Lizenz stehenden Ergebnisse werden auf [data.gv.at](http://data.gv.at/) veröffentlicht. 
 
-**Bundeswahlen (BMI)**
+#### Bundeswahlen (BMI)
+
 * EU Wahl [2014](https://www.data.gv.at/katalog/dataset/2b10a91b-51d5-4e34-b992-8fd3a3121f0d) → nicht auf Sprengelebene, nicht UTF8
 * [NRW13](https://www.data.gv.at/katalog/dataset/09716341-2bea-4298-9525-e936d8247d19)
 
-**Land Niederösterreich**
-* LTW 
-  * [2008](https://www.data.gv.at/katalog/dataset/ad0033dd-231e-440f-936f-1d6eecc50018): Latin1, schlechter Header, nicht auf Sprengelebene
-  * [2003](https://www.data.gv.at/katalog/dataset/c4ca1ffc-e8f1-4ce9-8acc-35a2f667b75b): Latin1, schlechter Header, nicht auf Sprengelebene
-  * [2013](https://www.data.gv.at/katalog/dataset/cc80fb78-6ede-4032-bed3-663c11629894): Latin1, schlechter Header, nicht auf Sprengelebene
-  * [1998](https://www.data.gv.at/katalog/dataset/land-noe-landtagswahlen/resource/4dcb7976-f982-4bb5-8d01-955cd80711bd): Latin1, schlechter Header, nicht auf Sprengelebene
-* [GRW](https://www.data.gv.at/katalog/dataset/c92921b8-c831-4f5e-8866-ab6d73047bfe)
-  * 1995: nicht auf Sprengelebene
-  * 2000: nicht auf Sprengelebene
-  * 2005: nicht auf Sprengelebene
-  * 2010: nicht auf Sprengelebene
+#### Land Niederösterreich
 
-**Land Wien**
-* Wiener Volksbefragungen: seit 2013
-* GRW
-  * 2005
-  * 2010
-  * 2015
-* Bezirksvertretung
-  * 2005
-  * 2010
-  * 2015
-  * 2016
+**LTW**
+* [2008](https://www.data.gv.at/katalog/dataset/ad0033dd-231e-440f-936f-1d6eecc50018): Latin1, schlechter Header, nicht auf Sprengelebene
+* [2003](https://www.data.gv.at/katalog/dataset/c4ca1ffc-e8f1-4ce9-8acc-35a2f667b75b): Latin1, schlechter Header, nicht auf Sprengelebene
+* [2013](https://www.data.gv.at/katalog/dataset/cc80fb78-6ede-4032-bed3-663c11629894): Latin1, schlechter Header, nicht auf Sprengelebene
+* [1998](https://www.data.gv.at/katalog/dataset/land-noe-landtagswahlen/resource/4dcb7976-f982-4bb5-8d01-955cd80711bd): Latin1, schlechter Header, nicht auf Sprengelebene
 
-### Wahlbehörden
+**[GRW](https://www.data.gv.at/katalog/dataset/c92921b8-c831-4f5e-8866-ab6d73047bfe)**
+* 1995: nicht auf Sprengelebene
+* 2000: nicht auf Sprengelebene
+* 2005: nicht auf Sprengelebene
+* 2010: nicht auf Sprengelebene
 
-Eine Auflistung der offiziellen Seiten der verschiedenen Wahlbehörden.
+#### Land Wien
 
+[Stadt Wien](https://www.wien.gv.at/politik/wahlen/index.html)
 
-**[Bundeswahlbehörde (BMI)](http://www.bmi.gv.at/cms/bmi_wahlen/)**
+**Volksbefragungen**
 
+* seit 2013
 
-**Landtags- und auch Gemeindratswahlen pro Bundesland**
-* Burgenland: [https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp](https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp)
-* Kärnten: [http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen](http://www.ktn.gv.at/39862_DE-LAND_UND_POLITIK-Wahlen)
-* Niederösterreich: [http://www.noe.gv.at/Politik-Verwaltung/Wahlen.html](http://www.noe.gv.at/Politik-Verwaltung/Wahlen.html)
-* Oberösterreich: [http://www.land-oberoesterreich.gv.at/12754.htm](http://www.land-oberoesterreich.gv.at/12754.htm) 
-* Salzburg: [https://www.salzburg.gv.at/pol/ls-wahl/](https://www.salzburg.gv.at/pol/ls-wahl/)
-* Steiermark: [http://www.verwaltung.steiermark.at/cms/beitrag/11679987/74837604/](http://www.verwaltung.steiermark.at/cms/beitrag/11679987/74837604/) 
-* Tirol: [https://wahlen.tirol.gv.at/](https://wahlen.tirol.gv.at/)
-* Vorarlberg: [http://www.vorarlberg.at/wahlen](http://www.vorarlberg.at/wahlen)
-* Wien: [https://www.wien.gv.at/politik/wahlen/index.html](https://www.wien.gv.at/politik/wahlen/index.html)
+**GRW**
+
+* 2005
+* 2010
+* 2015
+
+**Bezirksvertretung**
+
+* 2005
+* 2010
+* 2015
+* 2016
+
+#### Burgenland
+
+[Land Burgenland](https://apps.bgld.gv.at/web/egov.nsf/xpWahlen.xsp)
+
+#### Kärnten
+
+[Land Kärnten](https://www.ktn.gv.at/Land/Wahlen)
+
+#### Niederösterreich
+
+[Land Niederösterreich](http://www.noe.gv.at/Politik-Verwaltung/Wahlen.html)
+
+#### Oberösterreich
+
+[Land Oberösterreich](http://www.land-oberoesterreich.gv.at/12754.htm) 
+
+#### Salzburg
+
+[Land Salzburg](https://www.salzburg.gv.at/pol/wahl)
+
+#### Steiermark
+
+[Land Steiermark](http://www.verwaltung.steiermark.at/cms/beitrag/11679987/74837604/) 
+
+#### Tirol
+
+[Land Tirol](https://wahlen.tirol.gv.at/)
+
+#### Vorarlberg
+
+[Land Vorarlberg](http://www.vorarlberg.at/wahlen)
 
 ### Wissenschaft
 
@@ -72,6 +97,17 @@ Eine Auflistung der offiziellen Seiten der verschiedenen Wahlbehörden.
 * [Autnes](http://data.autnes.at/datadownload.htm)
 * [Rechnungshof](http://www.rechnungshof.gv.at/sonderaufgaben/parteiengesetz.html)
 * [European Election Database](http://www.nsd.uib.no/european_election_database/country/austria/)
+
+### Weitere Daten
+
+* [Parlament](https://www.parlament.gv.at/WWER/NR/)
+* [EveryPolitician](http://everypolitician.org/)
+  * [Wikidata:EveryPolitician](https://www.wikidata.org/w/index.php?title=Wikidata:EveryPolitician)
+* [Offenes Parlament](https://offenesparlament.at/)
+  * [Personen](https://offenesparlament.at/personen/XXV/)
+* [Meine Abgeordneten](https://www.meineabgeordneten.at/)
+* [Parteispende.at](http://parteispende.at/)
+* [Neuwal](http://neuwal.com/)
 
 ## Datenqualität
 

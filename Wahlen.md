@@ -57,6 +57,13 @@ Wahlbehörden:
 * Landeswahlbehörden
 * Bundeswahlbehörde
 
+Bei Wahlbehörden handelt es sich um eigenständige Kommisssionen, die aus einem oder einer Vorsitzenden (aus der jeweiligen Gebietskörperschaft) und aus VertreterInnen der Parteien bestehen.
+
+Zusammensetzung Sprengelwahlbehörde
+* SprengelwahlleiterIn
+* drei BeisitzerInnen
+* drei ErsatzbeisitzerInnen
+
 ### Bundespräsidentschaftswahlen
 
 ### Landtagswahlen 

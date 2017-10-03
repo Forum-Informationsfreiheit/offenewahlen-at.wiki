@@ -49,6 +49,14 @@ Nähere Infos zum Wahlrecht auf der [Wiki-Page](https://github.com/OKFNat/offene
 
 ### Nationalratswahlen
 
+Wahlbehörden:
+* Sprengelwahlbehörden (sofern vorhanden)
+* Gemeindewahlbehörden
+* besondere Wahlbehörden (sofern eingerichtet)
+* Bezirkswahlbehörden
+* Landeswahlbehörden
+* Bundeswahlbehörde
+
 ### Bundespräsidentschaftswahlen
 
 ### Landtagswahlen 

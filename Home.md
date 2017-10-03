@@ -74,6 +74,18 @@ BMI
 
 Wahlkarte per Post
 
+**Wahlkreise**
+
+Jedes Bundesland bildet einen Landeswahlkreis.
+
+**Stimmbezirke**
+
+Jeder politische Bezirk und jede Statutarstadt; in der Stadt Wien jeder Gemeindebezirk, in Niederösterreich und Vorarlberg jeder Verwaltungsbezirk.
+
+**Regionalwahlkreis**
+
+Die Stimmbezirke der Landeswahlkreise sind in einem oder mehreren Regionalwahlkreisen zusammengefasst.
+
 ## Ressourcen
 
 * [BMI - Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)

@@ -21,21 +21,20 @@ Das [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/) ist die Bundeswahlbehörde und r
 Es gibt etwa 13.000 Wahllokale.
 
 Die nächsten Wahlen ([Wikipedia](https://de.wikipedia.org/wiki/Wahltermine_in_%C3%96sterreich))
-1. 2017: Landtagswahlen Kärnten
-2. 2017, Herbst: Gemeinderatswahlen Burgenland
-3. 2018: Landtagswahl Niederösterreich 2018
-4. 2018: Landtagswahl Salzburg 2018
-5. 2018: Landtagswahl Tirol 
-6. 2018: Gemeinderatswahlen Innsbruck
-7. 2019: Landtagswahl Vorarlberg
-8. 2019, Mai: Europawahl
-9. Landtagswahl Wien 2020
-10. Landtagswahl Oberösterreich 2020
-11. Landtagswahl Steiermark 2020
-12. Landtagswahl Burgendland 2020
-13. Gemeinderatswahlen Niederösterreich 2020
-14. Gemeinderatswahlen Oberösterreich 2020
-15. Gemeinderatswahlen Kärnten 2021
+* 2018-03-04: Landtagswahlen Kärnten
+* 2018: Landtagswahl Niederösterreich 2018
+* 2018: Landtagswahl Salzburg 2018
+* 2018: Landtagswahl Tirol 
+* 2018: Gemeinderatswahlen Innsbruck
+* 2019: Landtagswahl Vorarlberg
+* 2019, Mai: Europawahl
+* Landtagswahl Wien 2020
+* Landtagswahl Oberösterreich 2020
+* Landtagswahl Steiermark 2020
+* Landtagswahl Burgendland 2020
+* Gemeinderatswahlen Niederösterreich 2020
+* Gemeinderatswahlen Oberösterreich 2020
+* Gemeinderatswahlen Kärnten 2021
 
 Mehr siehe [SORA Wahlkalendar](http://www.sora.at/suche-download/wahlkalender.html).
 

@@ -24,6 +24,56 @@ Hier findest du alle Ressourcen zum Projekt Offene Wahlen Österreich ([offenewa
 * Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.
 * ungefähr 13.000 Wahllokale
 
+## Glossar
+
+**Klub**
+
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
+
+**Partei**
+
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
+
+**Wahl**
+
+**Liste**
+
+Eine Wahlliste (auch Parteiliste) enthält die Kandidaten eines gemeinsamen Wahlvorschlags in einer bestimmten Reihenfolge.
+
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
+
+**Gemeindekennzahl**
+
+**Wikidata ID**
+
+**Wahl-Station**
+
+**Wahl-Sprengel**
+
+**Mandat**
+
+**Regionalwahlkreis**
+
+**Wahlbehörde**
+
+**Bundesministerium für Inneres**
+
+BMI
+
+**JSON**
+
+**API**
+
+**TXT**
+
+**Open Data**
+
+**Unique Identifier**
+
+**Briefwahl**
+
+Wahlkarte per Post
+
 ## Ressourcen
 
 * [BMI - Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)

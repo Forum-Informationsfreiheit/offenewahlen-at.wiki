@@ -165,6 +165,7 @@ ArbeiterIn, AngestellteR, PensionistIn
 * [Was Austria’s presidential election really a vote against populism?](http://blogs.lse.ac.uk/europpblog/2016/12/14/austria-presidential-election-populism/)
 * [Fact Checks of the 2016 US Election at New York Times](https://www.nytimes.com/interactive/2016/us/elections/fact-check.html)
 - [The Political Compass](https://www.politicalcompass.org/germany2017)
+* [Verteilung Parteistimmen](https://twitter.com/laurenzennser/status/919312451715387392/photo/1)
 
 ## Methoden
 

@@ -9,6 +9,8 @@ Informationen zu Visualisierungen: Beispiele, Praktisches etc.
 ## Projekte
 
 * [Dawingdata](http://www.drawingdata.net/)
+* Strategieanalysen
+  * [Gemeinden](http://vis.strategieanalysen.at/gemeinden/)
 * [wahl.furt.at](http://wahl.furt.at/)
 * [austromorph](https://austromorph.space/)
 * [Wahlanaysle](http://www.wahlanalyse.com/)

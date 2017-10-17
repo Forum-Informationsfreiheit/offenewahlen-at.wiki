@@ -157,6 +157,10 @@ ArbeiterIn, AngestellteR, PensionistIn
   * die besten Kompetenzen um die aktuelle Flüchtlingssituation zu bewältigen
   * die besten Konzepte um die Integartion von Flüchtlingen und Zuwanderern zu ermöglichen
 
+### Wahlprognosen
+
+* [Wer gewinnt die Bundestagswahl 2017?](https://www.inwt-statistics.de/blog-artikel-lesen/wahlprognose-fuer-die-bundestagswahl-2017.html)
+
 ### Sonstiges
 
 * [Wahlkarten und Urnenwahl - Anteilsdifferenzen](http://www.wahlanalyse.com/)

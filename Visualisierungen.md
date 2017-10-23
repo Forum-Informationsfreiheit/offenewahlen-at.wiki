@@ -19,6 +19,7 @@ Informationen zu Visualisierungen: Beispiele, Praktisches etc.
 * Guardian
 * Washington Post
 * FiveThirtyEight
+* Berliner Morgenpost
 
 ## Visualisierungs-Arten
 
@@ -92,6 +93,7 @@ All statistics here can be split by demographics and by geography (using maps); 
 * [orf.at - BPW16](http://orf.at/wahlergebnisse/bp16/#projection)
 * [Wer bisher bei den Bundestagswahlen das Rennen um die Plätze eins bis drei gewann](https://wahl.tagesspiegel.de/2017/karten/gemeindegewinner/)
 * [Ländliche Zweidrittelmehrheit in Schwarz-Blau](https://derstandard.at/2000066105435/Schwarz-Blau-holt-Zwei-Drittel-Mehrheit-am-Land)
+* [Analyse Bundestagswahl 2017](https://interaktiv.morgenpost.de/analyse-bundestagswahl-2017/)
 
 ## Tools
 

@@ -82,7 +82,9 @@ All statistics here can be split by demographics and by geography (using maps); 
 * [Bi-variate Choroplethen Karte](http://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/)
 * [Landtagswahl Niedersachsen 2013](http://nds2013.vis4.net/)
 * [Mapping two faces of the 2015 Vienna elections](http://www.metropop.eu/two-faces-of-vienna-elections.html)
+
 ### Anderes
+
 * [Vienna’s electorate gap — district by district](http://www.metropop.eu/vienna-electorate-map/)
 * [How far is Europe swinging to the right?](https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-austria-hungary.html?_r=0): relative Bar-Charts, 
 * [Slopegraphs](http://charliepark.org/slopegraphs/)
@@ -97,6 +99,8 @@ All statistics here can be split by demographics and by geography (using maps); 
 
 ## Tools
 
+* [Berliner Morgenpost](https://github.com/berlinermorgenpost)
+  * [BTW17](https://interaktiv.morgenpost.de/analyse-bundestagswahl-2017/data/btw17_analysis.html)
 * [ColorBrewer](http://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3)
 * [Colorpicker](http://tristen.ca/hcl-picker/#/hlc/6/1.05/CAF270/453B52)
 * [GIMP](https://www.gimp.org/)

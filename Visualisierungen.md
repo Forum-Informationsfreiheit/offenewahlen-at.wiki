@@ -22,6 +22,10 @@ Informationen zu Visualisierungen: Beispiele, Praktisches etc.
 * Berliner Morgenpost
 * [Tagesspiegel](https://wahl.tagesspiegel.de/2017/)
 
+## Personen
+* Michael Kreil
+* Flooh Perlot
+
 ## Visualisierungs-Arten
 
 * Minima-Maxima Auflistungen. 

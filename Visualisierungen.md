@@ -20,6 +20,7 @@ Informationen zu Visualisierungen: Beispiele, Praktisches etc.
 * Washington Post
 * FiveThirtyEight
 * Berliner Morgenpost
+* [Tagesspiegel](https://wahl.tagesspiegel.de/2017/)
 
 ## Visualisierungs-Arten
 

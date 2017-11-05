@@ -21,10 +21,10 @@ Das [BMI](http://www.bmi.gv.at/cms/bmi_wahlen/) ist die Bundeswahlbehörde und r
 Es gibt etwa 13.000 Wahllokale.
 
 Die nächsten Wahlen ([Wikipedia](https://de.wikipedia.org/wiki/Wahltermine_in_%C3%96sterreich))
-* 2018-03-04: Landtagswahlen Kärnten
-* 2018: Landtagswahl Niederösterreich 2018
-* 2018: Landtagswahl Salzburg 2018
-* 2018: Landtagswahl Tirol 
+* 2018-01-28: Landtagswahl Niederösterreich 2018 ([Wikipedia](https://de.wikipedia.org/wiki/Landtagswahl_in_Nieder%C3%B6sterreich_2018))
+* 2018-02-25: Landtagswahl Tirol  ([Wikipedia](https://de.wikipedia.org/wiki/Landtagswahl_in_Tirol_2018))
+* 2018-03-04: Landtagswahl Kärnten ([Wikipedia](https://de.wikipedia.org/wiki/Landtagswahl_in_K%C3%A4rnten_2018))
+* 2018-04-22: Landtagswahl Salzburg 2018 ([Wikipedia](https://de.wikipedia.org/wiki/Landtagswahl_in_Salzburg_2018))
 * 2018: Gemeinderatswahlen Innsbruck
 * 2019: Landtagswahl Vorarlberg
 * 2019, Mai: Europawahl

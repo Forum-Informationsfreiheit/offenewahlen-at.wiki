@@ -191,6 +191,8 @@ Zu §76c: Zumindest für Beschaffung und Überprüfung wird da schon Investiert.
 ## Software
 
 * [Google App](https://googlegeodevelopers.blogspot.co.at/2016/09/a-sizzling-open-source-release-for.html) → [Repo](https://github.com/google/election-au-2016)
+* [Michael Kreil - Twitter Analysis](https://github.com/MichaelKreil/twitter-analysis)
+* [Social Feed Manager](https://gwu-libraries.github.io/sfm-ui/)
 
 **Python**
 - [Open Election Data Pipeline](http://docs.openelections.net/guide/)

@@ -85,6 +85,10 @@ Generell sind die Ergebnisse auf der Website des [Bundesministeriums für Innere
 
 [Land Vorarlberg](http://www.vorarlberg.at/wahlen)
 
+## USA
+
+* [2016 United States Presidential Election Tweet Ids](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FPDI7IN)
+
 ## Wissenschaft
 
 * [GESIS FDZ Wahlen](http://www.gesis.org/das-institut/kompetenzzentren/fdz-wahlen/)

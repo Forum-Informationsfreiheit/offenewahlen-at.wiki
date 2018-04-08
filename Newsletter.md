@@ -1,6 +1,6 @@
 
 
-**Next**
+## Next
 
 * Mitmachen
 * Reporting von Bugs/Fehlern und deren Lösung muss sichtbar gemacht werden. Das Metalab schickt dazu immer einen kleinen Bericht im Newsletter mit aus, wer was wann gelöst/gemacht hat.

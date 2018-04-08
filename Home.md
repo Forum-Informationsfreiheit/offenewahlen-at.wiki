@@ -8,18 +8,20 @@ Hier findest du alle Ressourcen zum Projekt Offene Wahlen Österreich ([offenewa
 * [Website](https://github.com/OKFNat/offenewahlen-website): offenewahlen.at Website
 * [offenewahlen_results-standardizer](https://github.com/OKFNat/offenewahlen_results-standardizer): python script to convert election results to JSON standard for import to the offenewahlen-api.
 
-## Anstehende Wahlen
+## Elections in Austria
 
-* Landtagswahl Salzburg: 22. April 2018
-* Parlamentswahl Ungarn: Frühling 2018
-* Landtagswahl Tirol: 2018
-
-## Grundsätzliches
+**General**
 
 * Verhältniswahlrecht
 * Österreichische Staatsbürger_innen wenn sie spätestens am Tag der Wahl das 16. Lebensjahr vollendet haben
 * Passives Wahlrecht ab 18. Lebensjahr, für Bundespräsidentenwahl 35.
 * ungefähr 13.000 Wahllokale
+
+### Next elections
+
+* Landtagswahl Salzburg: 22. April 2018
+* Parlamentswahl Ungarn: Frühling 2018
+* Landtagswahl Tirol: 2018
 
 ## Glossar
 
@@ -83,7 +85,7 @@ Jeder politische Bezirk und jede Statutarstadt; in der Stadt Wien jeder Gemeinde
 
 Die Stimmbezirke der Landeswahlkreise sind in einem oder mehreren Regionalwahlkreisen zusammengefasst.
 
-## Ressourcen
+## Resources
 
 * [BMI - Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)
 * [Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)

@@ -1,12 +1,10 @@
-Hier findest du alle Ressourcen zum Projekt Offene Wahlen Österreich ([offenewahlen.at](http://offenewahlen.at/ressourcen)) zu finden. Diese wurden auf zwei verschiedene Arten aufgeteilt: Wiki-Seiten hier drinnen und eigene GitHub Repositories für die einzelnene Projekte. 
+Here are all resources about the project Offene Wahlen Österreich ([offenewahlen.at](http://offenewahlen.at/ressourcen)). Next to the specific project information, you can find all sub-project information on their respective GitHub repositories:
 
-**Other repositories:**
-
-* [API](https://github.com/OKFNat/offenewahlen-api): Wahldaten-API für Echtzeit-Ergebnisse wie finale Ergebnisse.
-* [Wikidata](https://github.com/OKFNat/offenewahlen-wikidata): Materialien-Sammlung zu Wahlen und Wikidata.
-* [API Spezifikation](https://github.com/OKFNat/offenewahlen-api-specification): Spezifikation eines offenen Datenstandard für eine restfull API. Sowohl Echtzeitdaten am Wahltag wie auch finale Ergebnisse.
+* [Open Election Data API](https://github.com/OKFNat/offenewahlen-api): Wahldaten-API für Echtzeit-Ergebnisse wie finale Ergebnisse.
+* [Wikidata knowledge collection](https://github.com/OKFNat/offenewahlen-wikidata): Materialien-Sammlung zu Wahlen und Wikidata.
+* [Open Election Data API specification](https://github.com/OKFNat/offenewahlen-api-specification): Spezifikation eines offenen Datenstandard für eine restfull API. Sowohl Echtzeitdaten am Wahltag wie auch finale Ergebnisse.
 * [Website](https://github.com/OKFNat/offenewahlen-website): offenewahlen.at Website
-* [offenewahlen_results-standardizer](https://github.com/OKFNat/offenewahlen_results-standardizer): python script to convert election results to JSON standard for import to the offenewahlen-api.
+* [Results standardizer](https://github.com/OKFNat/offenewahlen_results-standardizer): python script to convert election results to JSON standard for import to the offenewahlen-api.
 
 ## Elections in Austria
 

@@ -22,4 +22,14 @@
   * bmi
   * Datenmodellierung Wikidata Project einreichen	
 
+## Cooperations
+
+**potential ones**
+
+* Forum Informationsfreiheit
+* Meine Abgeordneten
+* Neuwal
+* Drawingdata
+* Aktionstage Politische Bildung: wegen Kooperation anfragen: http://www.politik-lernen.at/site/aktionstage
+
 ## Funding

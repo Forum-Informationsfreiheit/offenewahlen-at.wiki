@@ -10,5 +10,6 @@
   * [Electoral Law](https://github.com/OKFNat/offenewahlen-at/wiki/Electoral-Law)
   * [Visualization](https://github.com/OKFNat/offenewahlen-at/wiki/Visualizations)
   * [Projects](https://github.com/OKFNat/offenewahlen-at/wiki/Projects)
+  * [Glossar](https://github.com/OKFNat/offenewahlen-at/wiki/Glossar)
   * [Other Topics](https://github.com/OKFNat/offenewahlen-at/wiki/Other-Topics)
 

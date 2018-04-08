@@ -7,6 +7,7 @@
   * [Ideas](https://github.com/OKFNat/offenewahlen-at/wiki/Ideas)
 * [Information]()
   * [Elections](https://github.com/OKFNat/offenewahlen-at/wiki/Elections)
+  * [Campaigning](https://github.com/OKFNat/offenewahlen-at/wiki/Campaigning)
   * [Data](https://github.com/OKFNat/offenewahlen-at/wiki/Data)
   * [Election Research](https://github.com/OKFNat/offenewahlen-at/wiki/Election-Research)
   * [Electoral Law](https://github.com/OKFNat/offenewahlen-at/wiki/Electoral-Law)

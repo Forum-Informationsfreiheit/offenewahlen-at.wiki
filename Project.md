@@ -6,17 +6,6 @@
 * https://okfnlabs.org/blog/2017/12/21/bootstrapping-data-standards-with-frictionless-data.html?utm_content=buffer8137d&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 * andere Repos in README.md verlinken.
 * http://drawingdata.net/alter/
-* Überlegen welche Services man montarisieren könnte. Wer sind vorhanden Kunden bzw. welche Revenue-Streams gibt es?
-  * Medien
-  * Forschungsinstitute
-  * Bürgerinnen (am Wahltag)
-  * Bildungseinrichtungen: Universitäten, Schulen, 
-  * Wahlbehörden
-  * BMI
-* Funding checken
-  * Wikidata grants
-  * bmi
-  * Datenmodellierung Wikidata Project einreichen	
 
 ## Funding
 

@@ -1,5 +1,3 @@
-**[https://offenewahlen.at](http://offenewahlen.at)**
-
 Here are all resources about the project Offene Wahlen Österreich ([offenewahlen.at](http://offenewahlen.at/ressourcen)). 
 
 ![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)

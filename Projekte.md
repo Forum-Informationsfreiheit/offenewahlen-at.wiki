@@ -56,6 +56,8 @@ siehe [Visualisierungen](https://github.com/OKFNat/offenewahlen-at/wiki/Visualis
 * Wieviel kosten Wahlkampagnen?
 * Wer ist eigentlich zur Wahl zugelassen?
 * Welche Forderungen werden laut und wie stehen diese im Verhältnis zu Zahlen und Fakten?
+* https://github.com/OKFNat/offenewahlen-api/issues/186
+* https://github.com/OKFNat/offenewahlen-api/issues/183
 
 **Wahlbot**
 
@@ -85,3 +87,9 @@ Daten:
 * https://gist.github.com/ginseng666/e336d4914c16630fba062188c3593f51
 * https://gist.github.com/ginseng666/a6aa39710bac300291e12231fbae49d3
 * gültige Stimmen: muss bei wahlkarten immer 0 sein
+
+**Wahl-Wettspiel**
+
+* Ergebnis Rate Spiel https://github.com/OKFNat/offenewahlen-api/issues/129
+
+**Wikidata Sync-Script**

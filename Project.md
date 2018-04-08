@@ -22,7 +22,7 @@
   * bmi
   * Datenmodellierung Wikidata Project einreichen	
 
-## Ideen
+## Ideas
 
 * App zum finden des nächstgelegenen Wahllokals
 * Visualisierungs-Toolkit: Grundbausteine für das einfache Erstellen interaktiver Diagramme bei Wahlen
@@ -57,7 +57,7 @@
 
 **Urbanisierungsgrad**
 
-Daten:
+Data:
 
 * http://www.statistik.at/web_de/klassifikationen/regionale_gliederungen/stadt_land/index.html
 * www.statistik.at/wcm/idc/idcplg?IdcService=GET_NATIVE_FILE&RevisionSelectionMethod=LatestReleased&dDocName=063471

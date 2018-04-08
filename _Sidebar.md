@@ -1,6 +1,6 @@
 
-* [Projekt](https://github.com/OKFNat/offenewahlen-at/wiki/Project)
-  * [Narratives](https://github.com/OKFNat/offenewahlen-at/wiki/Narratives)
+* [Project](https://github.com/OKFNat/offenewahlen-at/wiki/Project)
+  * [Narrative](https://github.com/OKFNat/offenewahlen-at/wiki/Narratives)
   * [Newsletter](https://github.com/OKFNat/offenewahlen-at/wiki/Newsletter)
 * [Information]()
   * [Elections](https://github.com/OKFNat/offenewahlen-at/wiki/Elections)

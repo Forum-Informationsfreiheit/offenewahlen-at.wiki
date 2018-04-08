@@ -8,3 +8,8 @@
   * Bildungseinrichtungen: Universitäten, Schulen, 
   * Wahlbehörden
   * BMI
+
+* Funding checken
+  * Wikidata grants
+  * bmi
+  * Datenmodellierung Wikidata Project einreichen	

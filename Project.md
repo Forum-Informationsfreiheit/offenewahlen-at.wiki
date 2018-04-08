@@ -7,7 +7,7 @@
 * andere Repos in README.md verlinken.
 * http://drawingdata.net/alter/
 
-## Funding
+**Funding**
 
 * Überlegen welche Services man monetarisieren könnte. Wer sind vorhanden Kunden bzw. welche Revenue-Streams gibt es?
   * Medien
@@ -21,6 +21,9 @@
   * Wikidata grants
   * bmi
   * Datenmodellierung Wikidata Project einreichen	
+
+## Funding
+
 
 ## Ideas
 

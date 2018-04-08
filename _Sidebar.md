@@ -4,6 +4,7 @@
   * [Communication](https://github.com/OKFNat/offenewahlen-at/wiki/Communication)
     * [Narrative](https://github.com/OKFNat/offenewahlen-at/wiki/Narratives)
     * [Newsletter](https://github.com/OKFNat/offenewahlen-at/wiki/Newsletter)
+  * [Ideas](https://github.com/OKFNat/offenewahlen-at/wiki/Ideas)
 * [Information]()
   * [Elections](https://github.com/OKFNat/offenewahlen-at/wiki/Elections)
   * [Data](https://github.com/OKFNat/offenewahlen-at/wiki/Data)

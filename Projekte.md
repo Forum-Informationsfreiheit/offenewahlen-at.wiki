@@ -67,3 +67,21 @@ siehe [Visualisierungen](https://github.com/OKFNat/offenewahlen-at/wiki/Visualis
 * "Wie ist das Ergebnis in Vöcklabruck?" chatbot Implementation fuer Offene Wahlen - > Leute zum mitmachen einladen (svitlana, Philip, Chris, Tobias)
 * https://wit.ai/
 * https://dialogflow.com/
+
+**Fraud Detection App**
+
+* Fraud Detection und Visualisierungs Web-App/Tool
+
+**Urbanisierungsgrad**
+
+Daten:
+
+* http://www.statistik.at/web_de/klassifikationen/regionale_gliederungen/stadt_land/index.html
+* www.statistik.at/wcm/idc/idcplg?IdcService=GET_NATIVE_FILE&RevisionSelectionMethod=LatestReleased&dDocName=063471
+* http://drawingdata.net/offwahlen_basics2017_test/urbanisierung/
+* http://drawingdata.net/offwahlen_basics2017_test/laender/
+* http://drawingdata.net/offwahlen_basics2017_test/auszaehlungsgrad/
+* https://gist.github.com/ginseng666/f601dc924f2acf7066f0d670fd0a29a8
+* https://gist.github.com/ginseng666/e336d4914c16630fba062188c3593f51
+* https://gist.github.com/ginseng666/a6aa39710bac300291e12231fbae49d3
+* gültige Stimmen: muss bei wahlkarten immer 0 sein

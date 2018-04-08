@@ -56,3 +56,14 @@ siehe [Visualisierungen](https://github.com/OKFNat/offenewahlen-at/wiki/Visualis
 * Wieviel kosten Wahlkampagnen?
 * Wer ist eigentlich zur Wahl zugelassen?
 * Welche Forderungen werden laut und wie stehen diese im Verhältnis zu Zahlen und Fakten?
+
+**Wahlbot**
+
+* Chatbot Implementation fuer Offene Wahlen -> für Portfolio, erzeugt Aufmerksamkeit, ->
+* http://orf.at/stories/2369298/2369051/
+* http://orf.at/wahl/beingpresident/stories/2369271/
+* http://www.faz.net/aktuell/feuilleton/medien/wahlbots-von-donald-trump-hillary-clinton-duellieren-sich-14480033.html
+* https://www.youtube.com/watch?v=tOykUMvaozA
+* "Wie ist das Ergebnis in Vöcklabruck?" chatbot Implementation fuer Offene Wahlen - > Leute zum mitmachen einladen (svitlana, Philip, Chris, Tobias)
+* https://wit.ai/
+* https://dialogflow.com/

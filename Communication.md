@@ -7,6 +7,7 @@
 * Edit twice
 * Don't be rude
 * Use your real name
+* treat every user as a potential participant
 * Thank people for their work, especially outstanding or additional one.
 * Focus on facts, not opinions.
 * Don't post without a purpose

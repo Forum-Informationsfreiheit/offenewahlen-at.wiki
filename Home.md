@@ -1,4 +1,10 @@
-Here are all resources about the project Offene Wahlen Österreich ([offenewahlen.at](http://offenewahlen.at/ressourcen)). Next to the specific project information, you can find all sub-project information on their respective GitHub repositories:
+**[https://offenewahlen.at](http://offenewahlen.at)**
+
+Here are all resources about the project Offene Wahlen Österreich ([offenewahlen.at](http://offenewahlen.at/ressourcen)). 
+
+![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)
+
+To find out about other related activities of Offene Wahlen AT, please visit our [website](http://offenewahlen.at/) and our [offenewahlen-at GitHub repo](https://github.com/OKFNat/offenewahlen-at) or the sub-project repositories:
 
 * [Open Election Data API](https://github.com/OKFNat/offenewahlen-api): Wahldaten-API für Echtzeit-Ergebnisse wie finale Ergebnisse.
 * [Wikidata knowledge collection](https://github.com/OKFNat/offenewahlen-wikidata): Materialien-Sammlung zu Wahlen und Wikidata.
@@ -20,10 +26,3 @@ Here are all resources about the project Offene Wahlen Österreich ([offenewahle
 * Landtagswahl Salzburg: 22. April 2018
 * Parlamentswahl Ungarn: Frühling 2018
 * Landtagswahl Tirol: 2018
-
-## Resources
-
-* [BMI - Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)
-* [Wikipedia](https://de.wikipedia.org/wiki/Wahlen_in_%C3%96sterreich)
-* [Help.gv.at](https://www.help.gv.at/Portal.Node/hlpd/public/content/32/Seite.320000.html)
-* [Stadt Wien - Wahlen](https://www.wien.gv.at/politik/wahlen/index.html)

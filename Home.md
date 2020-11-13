@@ -6,7 +6,6 @@ To find out about other related activities of Offene Wahlen AT, please visit our
 
 * [Open Election Data API](https://github.com/OKFNat/offenewahlen-api): Wahldaten-API für Echtzeit-Ergebnisse wie finale Ergebnisse.
 * [Wikidata knowledge collection](https://github.com/OKFNat/offenewahlen-wikidata): Materialien-Sammlung zu Wahlen und Wikidata.
-* [Open Election Data API specification](https://github.com/OKFNat/offenewahlen-api-specification): Spezifikation eines offenen Datenstandard für eine restfull API. Sowohl Echtzeitdaten am Wahltag wie auch finale Ergebnisse.
 * [Website](https://github.com/OKFNat/offenewahlen-website): offenewahlen.at Website
 * [Results standardizer](https://github.com/OKFNat/offenewahlen_results-standardizer): python script to convert election results to JSON standard for import to the offenewahlen-api.
 
